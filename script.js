@@ -17,7 +17,7 @@ function normalizarTexto(texto) {
 
 async function cargarData() {
   try {
-    const response = await fetch("data/vinilos.json?v=98e4908");
+    const response = await fetch("data/vinilos.json?v=sencillos");
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
@@ -30,7 +30,9 @@ async function cargarData() {
       return {
         ...v,
         año_original: anioOrigen,
-        año_edicion: parseInt(v.año_edicion || v["año edición"]) || anioOrigen,
+        año_edicion: v.año_edicion === null
+          ? null
+          : parseInt(v.año_edicion || v["año edición"]) || anioOrigen,
         decada: decadaCalculada
       };
     });
