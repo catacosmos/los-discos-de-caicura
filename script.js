@@ -10,7 +10,7 @@ function normalizarTexto(texto) {
 
 async function cargarData() {
   try {
-    const response = await fetch("data/vinilos.json");
+    const response = await fetch("data/vinilos.json?v=98e4908");
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
