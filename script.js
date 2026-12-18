@@ -1,6 +1,7 @@
 let vinilos = [];
+const searchInput = document.getElementById("search-input");
 
-function limpiarTextoParaOrdenar(texto) {
+function normalizarTexto(texto) {
   return texto
     .toLowerCase() 
     .normalize("NFD").replace(/[\u0300-\u036f]/g, "") 
@@ -28,8 +29,8 @@ async function cargarData() {
     });
 
     vinilos.sort((a, b) => {
-      const artistaA = limpiarTextoParaOrdenar(a.artista);
-      const artistaB = limpiarTextoParaOrdenar(b.artista);
+      const artistaA = normalizarTexto(a.artista);
+      const artistaB = normalizarTexto(b.artista);
       return artistaA.localeCompare(artistaB);
     });
 
@@ -77,6 +78,20 @@ function mostrarVinilos(lista) {
   });
 }
 
+function obtenerLados(v) {
+  if (v.lados) return v.lados;
+  if (Array.isArray(v.canciones)) return [{ nombre: "", canciones: v.canciones }];
+
+  return Object.entries(v)
+    .filter(([clave, canciones]) =>
+      Array.isArray(canciones) && /^(?:canciones (?:side|lado) .+|Bonus Track)$/.test(clave)
+    )
+    .map(([clave, canciones]) => ({
+      nombre: clave.replace(/^canciones (?:side|lado) /, "Lado "),
+      canciones
+    }));
+}
+
 function abrirModal(v) {
   const modal = document.getElementById("modal-detalle");
   const content = document.getElementById("modal-body-content");
@@ -88,38 +103,13 @@ function abrirModal(v) {
   const generoMostrar = Array.isArray(v.genero) ? v.genero.join(", ") : (v.genero || 'N/A');
   const tamanoMostrar = Array.isArray(v.tamano) ? v.tamano.join(", ") : (v.tamano || 'N/A');
 
-  const configuracionLados = [
-    { etiqueta: "Side A", keys: ["canciones side A", "canciones side 1", "canciones lado 1", "canciones lado A"] },
-    { etiqueta: "Side B", keys: ["canciones side B", "canciones side 2", "canciones lado 2", "canciones lado B"] },
-    { etiqueta: "Side C", keys: ["canciones side C", "canciones side 3", "canciones lado 3", "canciones lado C"] },
-    { etiqueta: "Side D", keys: ["canciones side D", "canciones side 4", "canciones lado 4", "canciones lado D"] },
-    { etiqueta: "Side E", keys: ["canciones side E", "canciones side 5", "canciones lado 5", "canciones lado E"] },
-    { etiqueta: "Side F", keys: ["canciones side F", "canciones side 6", "canciones lado 6", "canciones lado F"] }
-  ];
-
-  let listaHTML = "";
-
-  if (v.canciones) {
-    listaHTML = `<ul>${v.canciones.map(c => `<li>${c}</li>`).join('')}</ul>`;
-  } else {
-    configuracionLados.forEach(lado => {
-      let cancionesEncontradas = null;
-      for (const key of lado.keys) {
-        if (v[key]) {
-          cancionesEncontradas = v[key];
-          break;
-        }
-      }
-      if (cancionesEncontradas) {
-        listaHTML += `
-          <h4 class="side-title">${lado.etiqueta}</h4>
-          <ul>${cancionesEncontradas.map(c => `<li>${c}</li>`).join('')}</ul>
-        `;
-      }
-    });
-  }
-
-  if (listaHTML === "") listaHTML = "<p>No hay lista de canciones disponible.</p>";
+  const listaHTML = obtenerLados(v)
+    .filter(lado => lado.canciones.length > 0)
+    .map(({ nombre, canciones }) => `
+      ${nombre ? `<h4 class="side-title">${nombre}</h4>` : ""}
+      <ul>${canciones.map(c => `<li>${c}</li>`).join("")}</ul>
+    `)
+    .join("") || "<p>No hay lista de canciones disponible.</p>";
 
   content.innerHTML = `
       <div class="modal-grid">
@@ -165,11 +155,10 @@ function cargarFiltros() {
   const filterArtista = document.getElementById("filter-artista");
   const filterDecada = document.getElementById("filter-decada");
   const filterGenero = document.getElementById("filter-genero"); 
-  const searchInput = document.getElementById("search-input");
   const sortSelect = document.getElementById("sort-select"); 
 
   const artistas = [...new Set(vinilos.map(v => v.artista))].sort((a, b) => {
-    return limpiarTextoParaOrdenar(a).localeCompare(limpiarTextoParaOrdenar(b));
+    return normalizarTexto(a).localeCompare(normalizarTexto(b));
   });
   
   const decadas = [...new Set(vinilos.map(v => v.decada))].filter(d => d !== 'Desconocida').sort();
@@ -210,7 +199,7 @@ function aplicarFiltros() {
   const artistaSeleccionado = document.getElementById("filter-artista").value;
   const decadaSeleccionada = document.getElementById("filter-decada").value;
   const generoSeleccionado = document.getElementById("filter-genero").value;
-  const textoBusqueda = document.getElementById("search-input").value.toLowerCase();
+  const palabras = searchInput.value.split(/\s+/).map(normalizarTexto).filter(Boolean);
   const sortOption = document.getElementById("sort-select").value; 
 
   let filtrados = vinilos.filter(v => {
@@ -220,17 +209,18 @@ function aplicarFiltros() {
     const coincideGenero = generoSeleccionado === "" || 
       (Array.isArray(v.genero) ? v.genero.includes(generoSeleccionado) : v.genero === generoSeleccionado);
 
-    const coincideTexto = v.titulo.toLowerCase().includes(textoBusqueda) ||
-      v.artista.toLowerCase().includes(textoBusqueda);
+    const titulo = normalizarTexto(v.titulo);
+    const artista = normalizarTexto(v.artista);
+    const coincideTexto = palabras.every(palabra => titulo.includes(palabra) || artista.includes(palabra));
 
     return coincideArtista && coincideDecada && coincideGenero && coincideTexto;
   });
 
   filtrados.sort((a, b) => {
-    const artistaA = limpiarTextoParaOrdenar(a.artista);
-    const artistaB = limpiarTextoParaOrdenar(b.artista);
-    const tituloA = limpiarTextoParaOrdenar(a.titulo);
-    const tituloB = limpiarTextoParaOrdenar(b.titulo);
+    const artistaA = normalizarTexto(a.artista);
+    const artistaB = normalizarTexto(b.artista);
+    const tituloA = normalizarTexto(a.titulo);
+    const tituloB = normalizarTexto(b.titulo);
 
     if (sortOption === "artista-za") {
       return artistaB.localeCompare(artistaA);
@@ -263,8 +253,14 @@ btnToggle.addEventListener("click", () => {
   }
 });
 
+document.getElementById("btn-borrar-busqueda").addEventListener("click", () => {
+  searchInput.value = "";
+  aplicarFiltros();
+  searchInput.focus();
+});
+
 document.getElementById("btn-limpiar").addEventListener("click", () => {
-  document.getElementById("search-input").value = "";
+  searchInput.value = "";
   document.getElementById("filter-artista").value = "";
   document.getElementById("filter-decada").value = "";
   document.getElementById("filter-genero").value = "";
