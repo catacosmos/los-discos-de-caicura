@@ -1,5 +1,12 @@
 let vinilos = [];
 const searchInput = document.getElementById("search-input");
+const btnBorrarBusqueda = document.getElementById("btn-borrar-busqueda");
+const btnToggle = document.getElementById("btn-toggle-filtros");
+const panelFiltros = document.getElementById("filtros-panel");
+const filterDecada = document.getElementById("filter-decada");
+const filterGenero = document.getElementById("filter-genero");
+const sortSelect = document.getElementById("sort-select");
+const limpiarContainer = document.getElementById("limpiar-container");
 
 function normalizarTexto(texto) {
   return texto
@@ -28,14 +35,8 @@ async function cargarData() {
       };
     });
 
-    vinilos.sort((a, b) => {
-      const artistaA = normalizarTexto(a.artista);
-      const artistaB = normalizarTexto(b.artista);
-      return artistaA.localeCompare(artistaB);
-    });
-
-    mostrarVinilos(vinilos);
     cargarFiltros();
+    aplicarFiltros();
   } catch (e) {
     console.error("Error cargando el JSON:", e);
     document.getElementById("vinilos-container").innerHTML = "<p style='color:red; text-align:center'>Error cargando datos. Revisa la consola (F12).</p>";
@@ -152,15 +153,6 @@ document.addEventListener('keydown', function(event) {
 });
 
 function cargarFiltros() {
-  const filterArtista = document.getElementById("filter-artista");
-  const filterDecada = document.getElementById("filter-decada");
-  const filterGenero = document.getElementById("filter-genero"); 
-  const sortSelect = document.getElementById("sort-select"); 
-
-  const artistas = [...new Set(vinilos.map(v => v.artista))].sort((a, b) => {
-    return normalizarTexto(a).localeCompare(normalizarTexto(b));
-  });
-  
   const decadas = [...new Set(vinilos.map(v => v.decada))].filter(d => d !== 'Desconocida').sort();
   
   let generosRaw = [];
@@ -173,11 +165,6 @@ function cargarFiltros() {
   });
   const generos = [...new Set(generosRaw)].sort();
 
-  filterArtista.innerHTML = '<option value="">Todos los Artistas</option>';
-  artistas.forEach(a => {
-    filterArtista.innerHTML += `<option value="${a}">${a}</option>`;
-  });
-
   filterDecada.innerHTML = '<option value="">Todas las Décadas</option>';
   decadas.forEach(d => {
     filterDecada.innerHTML += `<option value="${d}">${d}</option>`;
@@ -188,7 +175,6 @@ function cargarFiltros() {
     filterGenero.innerHTML += `<option value="${g}">${g}</option>`;
   });
 
-  filterArtista.addEventListener("change", aplicarFiltros);
   filterDecada.addEventListener("change", aplicarFiltros);
   filterGenero.addEventListener("change", aplicarFiltros);
   searchInput.addEventListener("input", aplicarFiltros);
@@ -196,14 +182,17 @@ function cargarFiltros() {
 }
 
 function aplicarFiltros() {
-  const artistaSeleccionado = document.getElementById("filter-artista").value;
-  const decadaSeleccionada = document.getElementById("filter-decada").value;
-  const generoSeleccionado = document.getElementById("filter-genero").value;
+  const decadaSeleccionada = filterDecada.value;
+  const generoSeleccionado = filterGenero.value;
   const palabras = searchInput.value.split(/\s+/).map(normalizarTexto).filter(Boolean);
-  const sortOption = document.getElementById("sort-select").value; 
+  const sortOption = sortSelect.value;
+  const hayFiltrosActivos = decadaSeleccionada !== "" || generoSeleccionado !== "";
+
+  btnBorrarBusqueda.hidden = searchInput.value === "";
+  limpiarContainer.hidden = !hayFiltrosActivos;
+  btnToggle.classList.toggle("activo", hayFiltrosActivos);
 
   let filtrados = vinilos.filter(v => {
-    const coincideArtista = artistaSeleccionado === "" || v.artista === artistaSeleccionado;
     const coincideDecada = decadaSeleccionada === "" || v.decada === decadaSeleccionada;
     
     const coincideGenero = generoSeleccionado === "" || 
@@ -213,7 +202,7 @@ function aplicarFiltros() {
     const artista = normalizarTexto(v.artista);
     const coincideTexto = palabras.every(palabra => titulo.includes(palabra) || artista.includes(palabra));
 
-    return coincideArtista && coincideDecada && coincideGenero && coincideTexto;
+    return coincideDecada && coincideGenero && coincideTexto;
   });
 
   filtrados.sort((a, b) => {
@@ -238,34 +227,23 @@ function aplicarFiltros() {
   mostrarVinilos(filtrados);
 }
 
-// NUEVO: Lógica para mostrar/ocultar el panel de filtros
-const btnToggle = document.getElementById("btn-toggle-filtros");
-const panelFiltros = document.getElementById("filtros-panel");
-
 btnToggle.addEventListener("click", () => {
-  panelFiltros.classList.toggle("oculto");
-  if (panelFiltros.classList.contains("oculto")) {
-    btnToggle.innerHTML = "Filtrar y Ordenar ▼";
-    btnToggle.classList.remove("activo");
-  } else {
-    btnToggle.innerHTML = "Ocultar Filtros ▲";
-    btnToggle.classList.add("activo");
-  }
+  panelFiltros.hidden = !panelFiltros.hidden;
+  btnToggle.setAttribute("aria-expanded", String(!panelFiltros.hidden));
 });
 
-document.getElementById("btn-borrar-busqueda").addEventListener("click", () => {
+btnBorrarBusqueda.addEventListener("click", () => {
   searchInput.value = "";
   aplicarFiltros();
   searchInput.focus();
 });
 
 document.getElementById("btn-limpiar").addEventListener("click", () => {
-  searchInput.value = "";
-  document.getElementById("filter-artista").value = "";
-  document.getElementById("filter-decada").value = "";
-  document.getElementById("filter-genero").value = "";
-  document.getElementById("sort-select").value = "default";
+  const filtroActivo = filterDecada.value ? filterDecada : filterGenero;
+  filterDecada.value = "";
+  filterGenero.value = "";
   aplicarFiltros();
+  filtroActivo.focus();
 });
 
 const btnSubir = document.getElementById("btn-subir");
