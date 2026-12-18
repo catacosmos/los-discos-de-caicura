@@ -205,22 +205,19 @@ function aplicarFiltros() {
   });
 
   filtrados.sort((a, b) => {
+    if (sortOption === "anio-asc") {
+      return (a.año_original || 0) - (b.año_original || 0);
+    }
+    if (sortOption === "anio-desc") {
+      return (b.año_original || 0) - (a.año_original || 0);
+    }
+
     const artistaA = normalizarTexto(a.artista);
     const artistaB = normalizarTexto(b.artista);
     const tituloA = normalizarTexto(a.titulo);
     const tituloB = normalizarTexto(b.titulo);
 
-    if (sortOption === "artista-za") {
-      return artistaB.localeCompare(artistaA);
-    } else if (sortOption === "titulo-az") {
-      return tituloA.localeCompare(tituloB);
-    } else if (sortOption === "anio-asc") {
-      return (a.año_original || 0) - (b.año_original || 0); 
-    } else if (sortOption === "anio-desc") {
-      return (b.año_original || 0) - (a.año_original || 0); 
-    } else {
-      return artistaA.localeCompare(artistaB) || tituloA.localeCompare(tituloB);
-    }
+    return artistaA.localeCompare(artistaB) || tituloA.localeCompare(tituloB);
   });
 
   mostrarVinilos(filtrados);
