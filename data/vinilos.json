@@ -7,12 +7,21 @@
     "genero": "Pop",
     "tamano": "12 pulgadas",
     "portada": "images/abbagrandesexitos_portada.jpg",
-    "canciones side 1": [
-      "SOS", "He is your brother", "Ring Ring", "Another town, another train", "Honey Honey", "So long", "Mamma mia"
-    ],
-    "canciones side 2": [
-      "I do, I do, I do, I do, I do", "People need love", "Waterloo", "Ninna pretty ballerina", 
-      "Bang-A-Boomerang", "Dance (While the music still goes on)", "Fernando"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "SOS", "He is your brother", "Ring Ring", "Another town, another train", "Honey Honey",
+          "So long", "Mamma mia"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "I do, I do, I do, I do, I do", "People need love", "Waterloo", "Ninna pretty ballerina",
+          "Bang-A-Boomerang", "Dance (While the music still goes on)", "Fernando"
+        ]
+      }
     ]
   },
   {
@@ -23,13 +32,21 @@
     "genero": ["Rock", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/backinblack_portada.jpg",
-    "canciones side 1": [
-      "Back In Black", "Hell's Bells", "Shoot To Thrill", 
-      "Given The Dog A Bone", "What Do You Do For Money Honey"
-    ],
-    "canciones side 2": [
-      "Rock And Roll Ain't Noise Pollution", "Let Me Put My Love Into You",
-       "You Shook Me All Night Long",  "Shake A Leg", "Have A Drink On Me"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Back In Black", "Hell's Bells", "Shoot To Thrill", "Given The Dog A Bone",
+          "What Do You Do For Money Honey"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Rock And Roll Ain't Noise Pollution", "Let Me Put My Love Into You",
+          "You Shook Me All Night Long", "Shake A Leg", "Have A Drink On Me"
+        ]
+      }
     ]
   },
   {
@@ -40,13 +57,18 @@
     "genero": "Rock",
     "tamano": "12 pulgadas",
     "portada": "images/aerosmithGH_portada.jpg",
-    "canciones side 1": [
-      "Dream On", "Same Old Song And Dance", "Sweet Emotion",
-      "Walk This Way", "Last Child"
-    ],
-    "canciones side 2": [
-      "Back In The Saddle", "Draw The Line", "Kings And Queens", "Come Together", 
-      "Remember (Walking In The Sand)"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Dream On", "Same Old Song And Dance", "Sweet Emotion", "Walk This Way", "Last Child"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Back In The Saddle", "Draw The Line", "Kings And Queens", "Come Together",
+          "Remember (Walking In The Sand)"
+        ]
+      }
     ]
   },
   {
@@ -57,13 +79,21 @@
     "genero": ["Electronic", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/hitsaha_portada.jpg",
-    "canciones side A": [
-      "Take On Me", "Cry Wolf", "Touchy", "You Are The One (Remix)", "Manhattan Skyline",
-      "The Blood That Moves The Body", "Hunting High And Low (Remix)"
-    ],
-    "canciones side B": [
-      "Move To Memphis", "I've Been Losing You", "The Living Daylights", "Crying In The Rain", 
-      "I Call Your Name", "Stay On These Roads", "The Sun Always Shines On TV"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Take On Me", "Cry Wolf", "Touchy", "You Are The One (Remix)", "Manhattan Skyline",
+          "The Blood That Moves The Body", "Hunting High And Low (Remix)"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Move To Memphis", "I've Been Losing You", "The Living Daylights", "Crying In The Rain",
+          "I Call Your Name", "Stay On These Roads", "The Sun Always Shines On TV"
+        ]
+      }
     ]
   },
   {
@@ -74,13 +104,21 @@
     "genero": ["Latin", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/15gh_portada.jpg",
-    "canciones lado 1": [
-      "Asi No Te Amara Jamas", "Hagamos Un Trato", "Como Un Titere", "Quiero Un Amor Total", "Quien Sera",
-      "Si O No", "Y Te Amo Igual", "El Gato Y Yo"
-    ],
-    "canciones lado 2": [
-      "Calla, El Silencio Es Sagrado", "Las Pequeñas Cosas", "Mi Buen Corazon", "El Me Mintio", 
-      "Dudas", "Desierto", "Siempre Te Amare"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Asi No Te Amara Jamas", "Hagamos Un Trato", "Como Un Titere", "Quiero Un Amor Total",
+          "Quien Sera", "Si O No", "Y Te Amo Igual", "El Gato Y Yo"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Calla, El Silencio Es Sagrado", "Las Pequeñas Cosas", "Mi Buen Corazon", "El Me Mintio",
+          "Dudas", "Desierto", "Siempre Te Amare"
+        ]
+      }
     ]
   },
   {
@@ -91,16 +129,24 @@
     "genero": ["Jazz", "Funk/Soul", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/BTBamy_portada.jpg",
-    "canciones side 1": [
-      "Rehab", "You Know I'm No Good", "Me & Mr Jones", "Just Friends", "Back To Black",
-      "Love Is A Losing Game"
-    ],
-    "canciones side 2": [
-      "Tears Dry On Their Own", "Wake Up Alone", "Some Unholy War", "He Can Only Hold Her", 
-      "You Know I'm No Good"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Rehab", "You Know I'm No Good", "Me & Mr Jones", "Just Friends", "Back To Black",
+          "Love Is A Losing Game"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Tears Dry On Their Own", "Wake Up Alone", "Some Unholy War", "He Can Only Hold Her",
+          "You Know I'm No Good"
+        ]
+      }
     ]
   },
-    {
+  {
     "titulo": "Ring My Bell",
     "artista": "Anita Ward",
     "año_original": 1979,
@@ -108,11 +154,15 @@
     "genero": "Funk/Soul",
     "tamano": ["12 pulgadas", "Maxi-Single"],
     "portada": "images/RingMyBell_portada.jpg",
-    "canciones side 1": [
-      "Ring My Bell"
-    ],
-    "canciones side 2": [
-      "Make Believe Lovers"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Ring My Bell"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Make Believe Lovers"]
+      }
     ]
   },
   {
@@ -123,11 +173,15 @@
     "genero": "Funk/Soul",
     "tamano": "12 pulgadas",
     "portada": "images/blackpumas_portada.jpg",
-    "canciones side 1": [
-      "Black Moon Rising", "Colors", "Know You Better", "Fire", "OCT 33"
-    ],
-    "canciones side 2": [
-      "Stay Gold", "Old Man", "Confines", "Touch the Sky", "Sweet Conversations"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Black Moon Rising", "Colors", "Know You Better", "Fire", "OCT 33"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Stay Gold", "Old Man", "Confines", "Touch the Sky", "Sweet Conversations"]
+      }
     ]
   },
   {
@@ -138,13 +192,21 @@
     "genero": ["Rock", "Folk", "World & Country"],
     "tamano": "12 pulgadas",
     "portada": "images/bdylanGH_portada.jpg",
-    "canciones side 1": [
-      "Rainy Day Women #12 & 35", "Blowin' In the Wind", "The Times They Are A-Changin'",
-      "It Ain't Me Babe", "Like A Rolling Stone"
-    ],
-    "canciones side 2": [
-      "Mr. Tambourine Man", "Subterranean Homesick Blues", "I Want You", 
-      "Positively 4th Street", "Just Like a Woman"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Rainy Day Women #12 & 35", "Blowin' In the Wind", "The Times They Are A-Changin'",
+          "It Ain't Me Babe", "Like A Rolling Stone"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Mr. Tambourine Man", "Subterranean Homesick Blues", "I Want You", "Positively 4th Street",
+          "Just Like a Woman"
+        ]
+      }
     ]
   },
   {
@@ -155,13 +217,21 @@
     "genero": "Reggae",
     "tamano": "12 pulgadas",
     "portada": "images/bobmarley_portada.jpg",
-    "canciones side 1": [
-      "Is This Love", "No Woman No Cry", "Could You Be Loved", "Three Little Birds",
-      "Buffalo Soldier", "Get Up Stand Up", "Stir It Up"
-    ],
-    "canciones side 2": [
-      "One Love / People Get Ready", "I Shot The Sheriff", "Waiting In Vain", "Redemption Song", 
-      "Satisfy My Soul", "Exodus", "Jamming"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Is This Love", "No Woman No Cry", "Could You Be Loved", "Three Little Birds",
+          "Buffalo Soldier", "Get Up Stand Up", "Stir It Up"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "One Love / People Get Ready", "I Shot The Sheriff", "Waiting In Vain", "Redemption Song",
+          "Satisfy My Soul", "Exodus", "Jamming"
+        ]
+      }
     ]
   },
   {
@@ -172,12 +242,21 @@
     "genero": "Rock",
     "tamano": "12 pulgadas",
     "portada": "images/7800_portada.jpg",
-    "canciones side 1": [
-      "In And Out Of Love", "The Price Of Love", "Only Lonely", "King Of The Mountain", "Silent Night"
-    ],
-    "canciones side 2": [
-      "Tokyo Road", "The Hardest Part Is The Night", "Always Run To You", 
-      "To The Fire", "Secret Dreams"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "In And Out Of Love", "The Price Of Love", "Only Lonely", "King Of The Mountain",
+          "Silent Night"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Tokyo Road", "The Hardest Part Is The Night", "Always Run To You", "To The Fire",
+          "Secret Dreams"
+        ]
+      }
     ]
   },
   {
@@ -188,11 +267,15 @@
     "genero": "Rock",
     "tamano": ["12 pulgadas", "Maxi-Single"],
     "portada": "images/bonjovimaxisingle_portada.jpg",
-    "canciones side 1": [
-      "Livin' On A Prayer"
-    ],
-    "canciones side 2": [
-      "You Give Love A Bad Name", "Edge Of A Broken Heart"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Livin' On A Prayer"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["You Give Love A Bad Name", "Edge Of A Broken Heart"]
+      }
     ]
   },
   {
@@ -203,12 +286,21 @@
     "genero": "Rock",
     "tamano": "12 pulgadas",
     "portada": "images/newjersey_portada.jpg",
-    "canciones side 1": [
-      "Lay Your Hands On Me", "Bad Medicine", "Born To Be My Baby", "Living In Sin", "Blood On Blood"
-    ],
-    "canciones side 2": [
-      "Homebound Train", "Wild Is The Wind", "Ride Cowboy Ride", "Stick To Your Guns", "I'll Be There For You",
-      "99 In The Shade", "Love For Sale"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Lay Your Hands On Me", "Bad Medicine", "Born To Be My Baby", "Living In Sin",
+          "Blood On Blood"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Homebound Train", "Wild Is The Wind", "Ride Cowboy Ride", "Stick To Your Guns",
+          "I'll Be There For You", "99 In The Shade", "Love For Sale"
+        ]
+      }
     ]
   },
   {
@@ -219,11 +311,21 @@
     "genero": "Rock",
     "tamano": "12 pulgadas",
     "portada": "images/slippery_portada.jpg",
-    "canciones side 1": [
-      "Let It Rock", "You Give Love A Bad Name", "Livin' On A Prayer", "Social Disease", "Wanted Dead Or Alive"
-    ],
-    "canciones side 2": [
-      "Raise Your Hands", "Without Love", "I'd Die For You", "Never Say Goodbye", "Wild In The Streets"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Let It Rock", "You Give Love A Bad Name", "Livin' On A Prayer", "Social Disease",
+          "Wanted Dead Or Alive"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Raise Your Hands", "Without Love", "I'd Die For You", "Never Say Goodbye",
+          "Wild In The Streets"
+        ]
+      }
     ]
   },
   {
@@ -234,11 +336,21 @@
     "genero": "Rock",
     "tamano": "12 pulgadas",
     "portada": "images/bruceusa_portada.jpg",
-    "canciones side 1": [
-      "Born In The U.S.A.", "Cover Me", "Darlington County", "Working On The Highway", "Downbound Train", "I'm On Fire"
-    ],
-    "canciones side 2": [
-      "No Surrender", "Bobby Jean", "I'm Goin' Down", "Glory Days", "Dancing In The Dark", "My Hometown"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Born In The U.S.A.", "Cover Me", "Darlington County", "Working On The Highway",
+          "Downbound Train", "I'm On Fire"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "No Surrender", "Bobby Jean", "I'm Goin' Down", "Glory Days", "Dancing In The Dark",
+          "My Hometown"
+        ]
+      }
     ]
   },
   {
@@ -249,11 +361,15 @@
     "genero": ["Hip Hop", "Funk/Soul", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/doowops_portada.jpg",
-    "canciones side 1": [
-      "Grenade", "Just The Way You Are", "Our First Time", "Runaway Baby", "The Lazy Song"
-    ],
-    "canciones side 2": [
-      "Marry You", "Talking To The Moon", "Liquor Store Blues", "Count On Me", "The Other Side"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Grenade", "Just The Way You Are", "Our First Time", "Runaway Baby", "The Lazy Song"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Marry You", "Talking To The Moon", "Liquor Store Blues", "Count On Me", "The Other Side"]
+      }
     ]
   },
   {
@@ -264,11 +380,18 @@
     "genero": "Rock",
     "tamano": "12 pulgadas",
     "portada": "images/recklessbryan_portada.jpg",
-    "canciones side 1": [
-      "One Night Love Affair", "She's Only Happy When She's Dancin'", "Run To You", "Heaven", "Somebody"
-    ],
-    "canciones side 2": [
-      "Summer Of '69", "Kids Wanna Rock", "It's Only Love", "Long Gone", "Ain't Gonna Cry"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "One Night Love Affair", "She's Only Happy When She's Dancin'", "Run To You", "Heaven",
+          "Somebody"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Summer Of '69", "Kids Wanna Rock", "It's Only Love", "Long Gone", "Ain't Gonna Cry"]
+      }
     ]
   },
   {
@@ -279,17 +402,23 @@
     "genero": ["Rock", "Latin"],
     "tamano": "12 pulgadas",
     "portada": "images/re_portada.jpg",
-    "canciones side A": [
-      "El Aparato", "La Ingrata", "El Ciclón", "El Borrego", "Esa Noche"
-    ],
-    "canciones side B": [
-      "24 Horas", "Ixtepec", "Trópico De Cáncer", "El Metro", "El Fin De La Infancia"
-    ], 
-    "canciones side C": [
-      "Madrugal", "Pez", "Verde", "La Negrita", "El Tlatoani Del Barrio"
-    ],
-    "canciones side D": [
-      "Las Flores", "La Pinta", "El Baile Y El Salón", "El Puñal Y El Corazón", "El Balcón"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": ["El Aparato", "La Ingrata", "El Ciclón", "El Borrego", "Esa Noche"]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["24 Horas", "Ixtepec", "Trópico De Cáncer", "El Metro", "El Fin De La Infancia"]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": ["Madrugal", "Pez", "Verde", "La Negrita", "El Tlatoani Del Barrio"]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": ["Las Flores", "La Pinta", "El Baile Y El Salón", "El Puñal Y El Corazón", "El Balcón"]
+      }
     ]
   },
   {
@@ -300,11 +429,21 @@
     "genero": "Rock",
     "tamano": "12 pulgadas",
     "portada": "images/partedelareligion_portada.jpg",
-    "canciones side 1": [
-      "Necesito Tu Amor", "Buscando Un Simbolo De Paz", "Parte De La Religion", "Rap De Las Hormigas", "Adela En El Carrousell"
-    ],
-    "canciones side 2": [
-      "No Voy En Tren", "Rezo Por Vos", "El Karma De Vivir Al Sur", "Ella Adivino", "La Ruta Del Tentempie"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Necesito Tu Amor", "Buscando Un Simbolo De Paz", "Parte De La Religion",
+          "Rap De Las Hormigas", "Adela En El Carrousell"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "No Voy En Tren", "Rezo Por Vos", "El Karma De Vivir Al Sur", "Ella Adivino",
+          "La Ruta Del Tentempie"
+        ]
+      }
     ]
   },
   {
@@ -315,11 +454,21 @@
     "genero": ["Rock", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/pianobar_portada.jpg",
-    "canciones side 1": [
-      "Demoliendo Hoteles", "Promesas Sobre El Bidet", "Raros Peinados Nuevos", "Piano Bar", "No Te Animás A Despegar?"
-    ],
-    "canciones side 2": [
-      "No Se Va A Llamar Mi Amor", "Tuve Tu Amor", "Rap Del Exilio", "Cerca De La Revolución", "Total Interferencia"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Demoliendo Hoteles", "Promesas Sobre El Bidet", "Raros Peinados Nuevos", "Piano Bar",
+          "No Te Animás A Despegar?"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "No Se Va A Llamar Mi Amor", "Tuve Tu Amor", "Rap Del Exilio", "Cerca De La Revolución",
+          "Total Interferencia"
+        ]
+      }
     ]
   },
   {
@@ -330,11 +479,15 @@
     "genero": "Latin",
     "tamano": "12 pulgadas",
     "portada": "images/chilombiana_portada.jpg",
-    "canciones side 1": [
-      "Medallita", "Pollera Amarilla", "Conductor", "Calentones", "Guarare", "No Me Busques"
-    ],
-    "canciones side 2": [
-      "Sombrero", "La Escoba", "Mira Si No He de Venir", "Regresa", "Mix Chilombiano"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Medallita", "Pollera Amarilla", "Conductor", "Calentones", "Guarare", "No Me Busques"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Sombrero", "La Escoba", "Mira Si No He de Venir", "Regresa", "Mix Chilombiano"]
+      }
     ]
   },
   {
@@ -345,13 +498,21 @@
     "genero": "Rock",
     "tamano": "12 pulgadas",
     "portada": "images/creedence_portada.jpg",
-    "canciones side 1": [
-      "Down On The Corner", "Looking Out My Back Door", "Proud Mary", "Fortunate Son", "Leave My Woman Alone", "Hoochie Coochie Man",
-      "My Toot Toot", "Van Kant Danz"
-    ],
-    "canciones side 2": [
-      "Midnight Special", "Bad Moon Rising", "The Night Time Is The Right Time", "Tombstone Shadow", "Sweet Hitch Hiker",
-      "Bronco", "The Left Alone"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Down On The Corner", "Looking Out My Back Door", "Proud Mary", "Fortunate Son",
+          "Leave My Woman Alone", "Hoochie Coochie Man", "My Toot Toot", "Van Kant Danz"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Midnight Special", "Bad Moon Rising", "The Night Time Is The Right Time",
+          "Tombstone Shadow", "Sweet Hitch Hiker", "Bronco", "The Left Alone"
+        ]
+      }
     ]
   },
   {
@@ -362,11 +523,15 @@
     "genero": ["Electronic", "Latin", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/danielaromo_portada.jpg",
-    "canciones side 1": [
-      "Abuso", "Dueña De Mi Corazon", "Mi Perdicion", "Ahora Tu", "Mas Vale Un Hombre"
-    ],
-    "canciones side 2": [
-      "No Puedo Creer", "Lastima", "Es Nuestro Amor", "Prometes", "Amor Con Amor Se Paga"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Abuso", "Dueña De Mi Corazon", "Mi Perdicion", "Ahora Tu", "Mas Vale Un Hombre"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["No Puedo Creer", "Lastima", "Es Nuestro Amor", "Prometes", "Amor Con Amor Se Paga"]
+      }
     ]
   },
   {
@@ -377,17 +542,32 @@
     "genero": ["Rock", "Funk/Soul", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/timelessclassics_portada.jpg",
-    "canciones side A": [
-      "You Make My Dreams", "I Can't Go For That (No Can Do)", "She's Gone", "Family Man", "Out Of Touch"
-    ],
-    "canciones side B": [
-      "Method Of Modern Love", "Private Eyes", "Sara Smile", "Wait For Me", "You've Lost That Lovin' Feeling"
-    ],
-    "canciones side C": [
-      "Kiss On My List", "Maneater", "One On One", "Say It Isn't So"
-    ],
-    "canciones side D": [
-      "Adult Education", "Everytime You Go Away (Live)", "Everything Your Heart Desires", "Rich Girl"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "You Make My Dreams", "I Can't Go For That (No Can Do)", "She's Gone", "Family Man",
+          "Out Of Touch"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Method Of Modern Love", "Private Eyes", "Sara Smile", "Wait For Me",
+          "You've Lost That Lovin' Feeling"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": ["Kiss On My List", "Maneater", "One On One", "Say It Isn't So"]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Adult Education", "Everytime You Go Away (Live)", "Everything Your Heart Desires",
+          "Rich Girl"
+        ]
+      }
     ]
   },
   {
@@ -398,11 +578,21 @@
     "genero": ["Electronic", "Rock", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/changestwo_portada.jpg",
-    "canciones side 1": [
-      "Aladdin Sane (1913-1938-197?)", "Oh! You Pretty Things", "Starman", "1984", "Ashes To Ashes"
-    ],
-    "canciones side 2": [
-      "Sound And Vision", "Fashion", "Wild Is The Wind", "John I'm Only Dancing (Again) 1975", "D.J."
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Aladdin Sane (1913-1938-197?)", "Oh! You Pretty Things", "Starman", "1984",
+          "Ashes To Ashes"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Sound And Vision", "Fashion", "Wild Is The Wind", "John I'm Only Dancing (Again) 1975",
+          "D.J."
+        ]
+      }
     ]
   },
   {
@@ -413,11 +603,15 @@
     "genero": "Rock",
     "tamano": "12 pulgadas",
     "portada": "images/24carat_portada.jpg",
-    "canciones side 1": [
-      "Woman From Tokyo", "Fireball", "Strange Kind Of Woman", "Never Before", "Black Night"
-    ],
-    "canciones side 2": [
-      "Speed King", "Smoke On The Water", "Child In Time"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Woman From Tokyo", "Fireball", "Strange Kind Of Woman", "Never Before", "Black Night"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Speed King", "Smoke On The Water", "Child In Time"]
+      }
     ]
   },
   {
@@ -428,23 +622,31 @@
     "genero": ["Electronic", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/thebestof_portada.jpg",
-    "canciones side A": [
-      "Personal Jesus", "Just Can't Get Enough", "Everything Counts"
-    ],
-    "canciones side B": [
-      "Enjoy The Silence", "Shake The Disease", "See You"
-    ],
-    "canciones side C": [
-      "It's No Good", "Strangelove", "Suffer Well"
-    ],
-    "canciones side D": [
-      "Dream On", "People Are People", "Martyr"
-    ],
-    "canciones side E": [
-      "Walking In My Shoes", "I Feel You", "Precious"
-    ],
-    "canciones side F": [
-      "Master And Servant", "New Life", "Never Let Me Down Again"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": ["Personal Jesus", "Just Can't Get Enough", "Everything Counts"]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["Enjoy The Silence", "Shake The Disease", "See You"]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": ["It's No Good", "Strangelove", "Suffer Well"]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": ["Dream On", "People Are People", "Martyr"]
+      },
+      {
+        "nombre": "Lado E",
+        "canciones": ["Walking In My Shoes", "I Feel You", "Precious"]
+      },
+      {
+        "nombre": "Lado F",
+        "canciones": ["Master And Servant", "New Life", "Never Let Me Down Again"]
+      }
     ]
   },
   {
@@ -455,11 +657,18 @@
     "genero": "Electronic",
     "tamano": "12 pulgadas",
     "portada": "images/violator_poratda.jpg",
-    "canciones side 1": [
-      "World In My Eyes", "Sweetest Perfection", "Personal Jesus", "Halo", "Waiting For The Night"
-    ],
-    "canciones side 2": [
-      "Enjoy The Silence", "Policy Of Truth", "Blue Dress", "Clean"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "World In My Eyes", "Sweetest Perfection", "Personal Jesus", "Halo",
+          "Waiting For The Night"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Enjoy The Silence", "Policy Of Truth", "Blue Dress", "Clean"]
+      }
     ]
   },
   {
@@ -470,13 +679,24 @@
     "genero": "Funk/Soul",
     "tamano": "12 pulgadas",
     "portada": "images/dianaross_portada.jpg",
-    "canciones side 1": [
-      "Touch Me In The Morning", "Love Hangover", "I'm Still Waiting", "Last Time I Saw Him", "Sorry Doesn't Always Make It Right",
-      "I Thought It Took A Little Time (But Today I Fell In Love)", "Theme From Mahogany (Do You Know Where You're Going To)"
-    ],
-    "canciones side 2": [
-      "Ain't No Mountain High Enough", "Remember Me", "One Love In My Lifetime", "Good Morning Heartache",
-      "All Of My Life", "Reach Out And Touch (Somebody's Hand)", "DoobeDood'nDoobe, DoobeDood'nDoobe, DoobeDood'nDoo"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Touch Me In The Morning", "Love Hangover", "I'm Still Waiting", "Last Time I Saw Him",
+          "Sorry Doesn't Always Make It Right",
+          "I Thought It Took A Little Time (But Today I Fell In Love)",
+          "Theme From Mahogany (Do You Know Where You're Going To)"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Ain't No Mountain High Enough", "Remember Me", "One Love In My Lifetime",
+          "Good Morning Heartache", "All Of My Life", "Reach Out And Touch (Somebody's Hand)",
+          "DoobeDood'nDoobe, DoobeDood'nDoobe, DoobeDood'nDoo"
+        ]
+      }
     ]
   },
   {
@@ -487,13 +707,15 @@
     "genero": ["Electronic", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/futurenostalgia_portada.jpg",
-    "canciones side 1": [
-      "Future Nostalgia", "Don't Start Now", "Cool", 
-      "Physical", "Levitating", "Pretty Please"
-    ],
-    "canciones side 2": [
-      "Hallucinate", "Love Again", "Break My Heart", 
-      "Good In Bed", "Boys Will Be Boys"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Future Nostalgia", "Don't Start Now", "Cool", "Physical", "Levitating", "Pretty Please"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Hallucinate", "Love Again", "Break My Heart", "Good In Bed", "Boys Will Be Boys"]
+      }
     ]
   },
   {
@@ -504,22 +726,35 @@
     "genero": ["Rock", "Blues", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/diamonds_portada.jpg",
-    "canciones side A": [
-      "Your Song", "Tiny Dancer", "Rocket Man (I Think It's Going To Be A Long, Long Time)", 
-      "Crocodile Rock", "Daniel"
-    ],
-    "canciones side B": [
-      "Saturday Night's Alright (For Fighting)", "Goodbye Yellow Brick Road", 
-      "Candle In The Wind", 
-      "Bennie And The Jets", "Someone Saved My Life Tonight"
-    ],
-    "canciones side C": [
-      "Don't Go Breaking My Heart", "Sorry Seems To Be The Hardest Word", 
-      "Song For Guy", "Blue Eyes", "I'm Still Standing", "I Guess That's Why They Call It The Blues"
-    ],
-    "canciones side D": [
-      "Nikita", "Sacrifice", "Don't Let The Sun Go Down On Me",
-      "Can You Feel The Love Tonight", "Are You Ready For Love?"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Your Song", "Tiny Dancer", "Rocket Man (I Think It's Going To Be A Long, Long Time)",
+          "Crocodile Rock", "Daniel"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Saturday Night's Alright (For Fighting)", "Goodbye Yellow Brick Road",
+          "Candle In The Wind", "Bennie And The Jets", "Someone Saved My Life Tonight"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Don't Go Breaking My Heart", "Sorry Seems To Be The Hardest Word", "Song For Guy",
+          "Blue Eyes", "I'm Still Standing", "I Guess That's Why They Call It The Blues"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Nikita", "Sacrifice", "Don't Let The Sun Go Down On Me", "Can You Feel The Love Tonight",
+          "Are You Ready For Love?"
+        ]
+      }
     ]
   },
   {
@@ -530,22 +765,41 @@
     "genero": ["Rock and Roll"],
     "tamano": "12 pulgadas",
     "portada": "images/elvis_portada.jpg",
-    "canciones side A": [
-      "Heartbreak Hotel", "Don't Be Cruel", "Hound Dog", "Love Me Tender", "Too Much", "All Shook Up",
-      "(Let Me Be Your) Teddy Bear", "Jailhouse Rock"
-    ],
-    "canciones side B": [
-      "Don't", "Hard Headed Woman", "One Night", "(Now And Then There's) A Fool Such As I", 
-      "A Big Hunk O'Love", "Stuck On You", "It's Now Or Never"
-    ],
-    "canciones side C": [
-      "Are You Lonesome Tonight?", "Wooden Heart", "Surrender", "(Marie's The Name) His Latest Flame", 
-      "Can't Help Falling In Love", "Good Luck Charm", "She's Not You", "Return To Sender", "(You're The) Devil In Disguise"
-    ],
-    "canciones side D": [
-      "Crying In The Chapel", "In The Ghetto", "Suspicious Minds", "The Wonder Of You", "Burning Love", "Way Down"
-    ],
-    "Bonus Track": ["A Little Less Conversation (JXL Radio Edit Remix)"]
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Heartbreak Hotel", "Don't Be Cruel", "Hound Dog", "Love Me Tender", "Too Much",
+          "All Shook Up", "(Let Me Be Your) Teddy Bear", "Jailhouse Rock"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Don't", "Hard Headed Woman", "One Night", "(Now And Then There's) A Fool Such As I",
+          "A Big Hunk O'Love", "Stuck On You", "It's Now Or Never"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Are You Lonesome Tonight?", "Wooden Heart", "Surrender",
+          "(Marie's The Name) His Latest Flame", "Can't Help Falling In Love", "Good Luck Charm",
+          "She's Not You", "Return To Sender", "(You're The) Devil In Disguise"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Crying In The Chapel", "In The Ghetto", "Suspicious Minds", "The Wonder Of You",
+          "Burning Love", "Way Down"
+        ]
+      },
+      {
+        "nombre": "Pista extra",
+        "canciones": ["A Little Less Conversation (JXL Radio Edit Remix)"]
+      }
+    ]
   },
   {
     "titulo": "Emmanuel",
@@ -555,13 +809,21 @@
     "genero": ["Latin"],
     "tamano": "12 pulgadas",
     "portada": "images/emmanuel_portada.jpg",
-    "canciones side A": [
-      "Hay Que Arrimar El Alma", "Nuestro Amor", "Detenedla Ta", 
-      "Aqui No Hay Sitio Para Ti", "Porque Ella No Sabe Vivir Sin Mi"
-    ],
-    "canciones side B": [
-      "Pobre Diablo", "Seguia Lloviendo Afuera", "Cuando No Es Contigo",
-      "Vamos A Amarnos Despacio", "Venga"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Hay Que Arrimar El Alma", "Nuestro Amor", "Detenedla Ta", "Aqui No Hay Sitio Para Ti",
+          "Porque Ella No Sabe Vivir Sin Mi"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Pobre Diablo", "Seguia Lloviendo Afuera", "Cuando No Es Contigo",
+          "Vamos A Amarnos Despacio", "Venga"
+        ]
+      }
     ]
   },
   {
@@ -572,13 +834,21 @@
     "genero": ["Latin", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/emmanuel15_portada.jpg",
-    "canciones side 1": [
-      "Tengo", "Insoportablemente Bella", "Amor Sin Final", 
-      "Enredadito A Tu Cintura", "Él Y Yo", "Si Ese Tiempo Pudiera Volver", "Todo Se Derrumbó Dentro De Mi"
-    ],
-    "canciones side 2": [
-      "Será", "Al Final", "Un Tal José", "Tú Y Yo", "Amanecí En Tus Brazos",
-      "Sin Caballero No Hay Dama", "Señora Hora Por Hora", "Ven Con El Alma Desnuda"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Tengo", "Insoportablemente Bella", "Amor Sin Final", "Enredadito A Tu Cintura", "Él Y Yo",
+          "Si Ese Tiempo Pudiera Volver", "Todo Se Derrumbó Dentro De Mi"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Será", "Al Final", "Un Tal José", "Tú Y Yo", "Amanecí En Tus Brazos",
+          "Sin Caballero No Hay Dama", "Señora Hora Por Hora", "Ven Con El Alma Desnuda"
+        ]
+      }
     ]
   },
   {
@@ -589,13 +859,21 @@
     "genero": ["Alternative Metal", "Funk Metal", "Alternative Rock"],
     "tamano": "12 pulgadas",
     "portada": "images/realthing_portada.jpg",
-    "canciones side 1": [
-      "From Out Of Nowhere", "Epic", "Falling To Pieces", 
-      "Surprise! You're Dead!", "Zombie Eaters"
-    ],
-    "canciones side 2": [
-      "The Real Thing", "Underwater Love", "The Morning After", "Woodpecker From Mars",
-      "War Pigs", "Edge Of The World"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "From Out Of Nowhere", "Epic", "Falling To Pieces", "Surprise! You're Dead!",
+          "Zombie Eaters"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "The Real Thing", "Underwater Love", "The Morning After", "Woodpecker From Mars",
+          "War Pigs", "Edge Of The World"
+        ]
+      }
     ]
   },
   {
@@ -606,17 +884,26 @@
     "genero": ["Rock", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/elamordespuesdelamor_portada.jpg",
-    "canciones side A": [
-      "El Amor Después Del Amor", "Dos Días En La Vida", "La Verónica", "Tráfico Por Katmandú"
-    ],
-    "canciones side B": [
-      "Pétalo De Sal", "Sacha, Sissí Y El Círculo De Baba", "Un Vestido Y Un Amor", "Tumbas De La Gloria"
-    ],
-    "canciones side C": [
-      "La Rueda Mágica", "Creo", "Detrás Del Muro De Los Lamentos"
-    ],
-    "canciones side D": [
-      "La Balada De Donna Helena", "Brillante Sobre El Mic", "A Rodar Mi Vida"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": ["El Amor Después Del Amor", "Dos Días En La Vida", "La Verónica", "Tráfico Por Katmandú"]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Pétalo De Sal", "Sacha, Sissí Y El Círculo De Baba", "Un Vestido Y Un Amor",
+          "Tumbas De La Gloria"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": ["La Rueda Mágica", "Creo", "Detrás Del Muro De Los Lamentos"]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": ["La Balada De Donna Helena", "Brillante Sobre El Mic", "A Rodar Mi Vida"]
+      }
     ]
   },
   {
@@ -627,12 +914,18 @@
     "genero": ["Rock"],
     "tamano": "12 pulgadas",
     "portada": "images/rumours_portada.jpg",
-    "canciones side 1": [
-      "Second Hand News", "Dreams", "Never Going Back Again", 
-      "Don't Stop", "Go Your Own Way", "Songbird"
-    ],
-    "canciones side 2": [
-      "The Chain", "You Make Loving Fun", "I Don't Want To Know", "Oh Daddy", "Gold Dust Woman"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Second Hand News", "Dreams", "Never Going Back Again", "Don't Stop", "Go Your Own Way",
+          "Songbird"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["The Chain", "You Make Loving Fun", "I Don't Want To Know", "Oh Daddy", "Gold Dust Woman"]
+      }
     ]
   },
   {
@@ -643,21 +936,35 @@
     "genero": ["Jazz", "Pop", "Stage & Screen"],
     "tamano": "12 pulgadas",
     "portada": "images/beautifulsongs_portada.jpg",
-    "canciones side A": [
-      "Strangers In The Night", "Stardust", "Swinging On A Star",
-      "Summer Wind", "A Fine Romance", "Baubles, Bangles And Beads"
-    ],
-    "canciones side B": [
-      "Moon River", "Call Me Irresponsible", "Somethin' Stupid",
-      "The Shadow Of Your Smile", "September Song", "That's Life"
-    ],
-    "canciones side C": [
-      "My Way", "Goody Goody", "Moonlight Serenade", 
-      "It Was A Very Good Year", "Days Of Wine And Roses", "Ring-A-Ding Ding"
-    ],
-    "canciones side D": [
-      "The Girl From Ipanema", "More", "Ol' Man River",
-      "Cycles", "Come Fly With Me", "What Now My Love"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Strangers In The Night", "Stardust", "Swinging On A Star", "Summer Wind",
+          "A Fine Romance", "Baubles, Bangles And Beads"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Moon River", "Call Me Irresponsible", "Somethin' Stupid", "The Shadow Of Your Smile",
+          "September Song", "That's Life"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "My Way", "Goody Goody", "Moonlight Serenade", "It Was A Very Good Year",
+          "Days Of Wine And Roses", "Ring-A-Ding Ding"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "The Girl From Ipanema", "More", "Ol' Man River", "Cycles", "Come Fly With Me",
+          "What Now My Love"
+        ]
+      }
     ]
   },
   {
@@ -665,14 +972,18 @@
     "artista": "George Michael",
     "año_original": 1987,
     "año_edicion": 1987,
-    "genero": ["Electronic", "Rock", "Funk / Soul", "Pop"],
+    "genero": ["Electronic", "Rock", "Funk/Soul", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/faith_portada.jpg",
-    "canciones side 1": [
-      "Faith", "Father Figure", "I Want Your Sex", "One More Try"
-    ],
-    "canciones side 2": [
-      "Hard Day", "Hand To Mouth", "Look At Your Hands", "Monkey", "Kissing A Fool"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Faith", "Father Figure", "I Want Your Sex", "One More Try"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Hard Day", "Hand To Mouth", "Look At Your Hands", "Monkey", "Kissing A Fool"]
+      }
     ]
   },
   {
@@ -680,14 +991,21 @@
     "artista": "George Michael",
     "año_original": 1990,
     "año_edicion": 1990,
-    "genero": ["Electronic", "Rock", "Funk / Soul", "Pop"],
+    "genero": ["Electronic", "Rock", "Funk/Soul", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/listenwithout_portada.jpg",
-    "canciones side 1": [
-      "Praying For Time", "Freedom 90", "They Won't Go When I Go", "Something To Save", "Cowboys & Angels"
-    ],
-    "canciones side 2": [
-      "Waiting For That Day", "Mothers Pride", "Heal The Pain", "Soul Free", "Waiting (Reprise)"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Praying For Time", "Freedom 90", "They Won't Go When I Go", "Something To Save",
+          "Cowboys & Angels"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Waiting For That Day", "Mothers Pride", "Heal The Pain", "Soul Free", "Waiting (Reprise)"]
+      }
     ]
   },
   {
@@ -698,11 +1016,15 @@
     "genero": ["Rock"],
     "tamano": "12 pulgadas",
     "portada": "images/blacksmokerising_portada.jpg",
-    "canciones side A": [
-      "Highway Tune", "Safari Song"
-    ],
-    "canciones side B": [
-      "Flower Power", "Black Smoke Rising"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": ["Highway Tune", "Safari Song"]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["Flower Power", "Black Smoke Rising"]
+      }
     ]
   },
   {
@@ -713,19 +1035,25 @@
     "genero": ["Rock"],
     "tamano": "12 pulgadas",
     "portada": "images/gunsgreatest_portada.jpg",
-    "canciones side G": [
-      "Welcome To The Jungle", "Sweet Child O' Mine", "Shadow Of Your Love", "Patience"
-    ],
-    "canciones side N": [
-      "Paradise City", "Knockin' On Heaven's Door", "Civil War"
-    ],
-    "canciones side F'N": [
-      "You Could Be Mine", "Don't Cry (Original)", "November Rain", "Live And Let Die"
-    ],
-    "canciones side R": [
-      "Yesterdays", "Ain't It Fun", "Since I Don't Have You", "Sympathy For The Devil"
+    "lados": [
+      {
+        "nombre": "Lado G",
+        "canciones": ["Welcome To The Jungle", "Sweet Child O' Mine", "Shadow Of Your Love", "Patience"]
+      },
+      {
+        "nombre": "Lado N",
+        "canciones": ["Paradise City", "Knockin' On Heaven's Door", "Civil War"]
+      },
+      {
+        "nombre": "Lado F'N",
+        "canciones": ["You Could Be Mine", "Don't Cry (Original)", "November Rain", "Live And Let Die"]
+      },
+      {
+        "nombre": "Lado R",
+        "canciones": ["Yesterdays", "Ain't It Fun", "Since I Don't Have You", "Sympathy For The Devil"]
+      }
     ]
-  },  
+  },
   {
     "titulo": "Amor Amarillo",
     "artista": "Gustavo Cerati",
@@ -734,17 +1062,23 @@
     "genero": ["Rock", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/amoramarillo_portada.jpg",
-    "canciones side A": [
-      "Amor Amarillo", "Lisa", "Te Llevo Para Que Me Lleves"
-    ],
-    "canciones side B": [
-      "Pulsar", "Cabeza De Medusa", "Av. Alcorta"
-    ],
-    "canciones side C": [
-      "Bajan", "Rombos", "Ahora Es Nunca"
-    ],
-    "canciones side D": [
-      "A Merced", "Torteval"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": ["Amor Amarillo", "Lisa", "Te Llevo Para Que Me Lleves"]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["Pulsar", "Cabeza De Medusa", "Av. Alcorta"]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": ["Bajan", "Rombos", "Ahora Es Nunca"]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": ["A Merced", "Torteval"]
+      }
     ]
   },
   {
@@ -755,17 +1089,29 @@
     "genero": ["Rock", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/theverybest_portada.jpg",
-    "canciones side A": [
-      "Need You Tonight", "Mystify", "Suicide Blonde", "Taste It", "Original Sin"
-    ],
-    "canciones side B": [
-      "Heaven Sent", "Disappear", "Never Tear Us Apart", "The Gift", "Devil Inside"
-    ],
-    "canciones side C": [
-      "Beautiful Girl", "By My Side", "Kiss The Dirt (Falling Down The Mountain)", "Elegantly Wasted", "New Sensation"
-    ],
-    "canciones side D": [
-      "What You Need", "Listen Like Thieves", "Just Keep Walking", "Bitter Tears", "Baby Don't Cry"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": ["Need You Tonight", "Mystify", "Suicide Blonde", "Taste It", "Original Sin"]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["Heaven Sent", "Disappear", "Never Tear Us Apart", "The Gift", "Devil Inside"]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Beautiful Girl", "By My Side", "Kiss The Dirt (Falling Down The Mountain)",
+          "Elegantly Wasted", "New Sensation"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "What You Need", "Listen Like Thieves", "Just Keep Walking", "Bitter Tears",
+          "Baby Don't Cry"
+        ]
+      }
     ]
   },
   {
@@ -773,15 +1119,24 @@
     "artista": "James Brown",
     "año_original": 2018,
     "año_edicion": 2018,
-    "genero": ["Funk / Soul"],
+    "genero": ["Funk/Soul"],
     "tamano": "12 pulgadas",
     "portada": "images/jamesbrown_portada.jpg",
-    "canciones side A": [
-      "Sex Machine", "I Got The Feelin'", "The Boss", "People Get Up And Drive Funky Soul", 
-      "Papa's Got A Brand New Car", "Forever Suffering"
-    ],
-    "canciones side B": [
-      "I Got You (I Feel Good)", "Try Me", "The Payback", "Cold Sweat", "Maybe I'll Understand", "Out Of Sight"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Sex Machine", "I Got The Feelin'", "The Boss", "People Get Up And Drive Funky Soul",
+          "Papa's Got A Brand New Car", "Forever Suffering"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "I Got You (I Feel Good)", "Try Me", "The Payback", "Cold Sweat", "Maybe I'll Understand",
+          "Out Of Sight"
+        ]
+      }
     ]
   },
   {
@@ -792,12 +1147,18 @@
     "genero": ["Rock"],
     "tamano": "12 pulgadas",
     "portada": "images/janisjoplin_portada.jpg",
-    "canciones side 1": [
-      "Piece Of My Heart", "Summertime", "Try (Just A Little Bit Harder)", 
-      "Cry Baby", "Me And Bobby McGee"
-    ],
-    "canciones side 2": [
-      "Down On Me", "Get It While You Can", "Bye, Bye Baby", "Move Over", "Ball And Chain"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Piece Of My Heart", "Summertime", "Try (Just A Little Bit Harder)", "Cry Baby",
+          "Me And Bobby McGee"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Down On Me", "Get It While You Can", "Bye, Bye Baby", "Move Over", "Ball And Chain"]
+      }
     ]
   },
   {
@@ -808,13 +1169,22 @@
     "genero": ["Electronic", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/jimmy_portada.jpg",
-    "canciones side 1": [
-      "Smalltown Boy", "Don't Leave Me This Way", "Ain't Necessarily So", 
-      "To Love Somebody", "Comment Te Dire Adieu", "Run From Love", "Never Can Say Goodbye"
-    ],
-    "canciones side 2": [
-      "Why?", "You Are My World", "For A Friend", "I Feel Love/Johnny Remember Me", 
-      "There's More To Love Than Boy Meets Girl", "So Cold The Night", "You Make Me Feel (Mighty Real)"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Smalltown Boy", "Don't Leave Me This Way", "Ain't Necessarily So", "To Love Somebody",
+          "Comment Te Dire Adieu", "Run From Love", "Never Can Say Goodbye"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Why?", "You Are My World", "For A Friend", "I Feel Love/Johnny Remember Me",
+          "There's More To Love Than Boy Meets Girl", "So Cold The Night",
+          "You Make Me Feel (Mighty Real)"
+        ]
+      }
     ]
   },
   {
@@ -825,17 +1195,26 @@
     "genero": ["Latin", "Folk", "World & Country"],
     "tamano": "12 pulgadas",
     "portada": "images/joevasconcellos_portada.jpg",
-    "canciones side A": [
-      "Ciudad Traicionera", "Preemergencia", "Huellas", "Una Fiebre"
-    ],
-    "canciones side B": [
-      "Solo Por Esta Noche", "Las Seis", "Induce", "Mágico", "Conciencia"
-    ],
-    "canciones side C": [
-      "Coolpa", "Me Demoro", "La Funa", "Blusa Transparente", "Quieto"
-    ],
-    "canciones side D": [
-      "Sueltalapepa", "De Terror", "Sed De Gol", "Hijo Del Sol Luminoso", "(Bonus Track) La Joya Del Pacífico"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": ["Ciudad Traicionera", "Preemergencia", "Huellas", "Una Fiebre"]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["Solo Por Esta Noche", "Las Seis", "Induce", "Mágico", "Conciencia"]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": ["Coolpa", "Me Demoro", "La Funa", "Blusa Transparente", "Quieto"]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Sueltalapepa", "De Terror", "Sed De Gol", "Hijo Del Sol Luminoso",
+          "(Bonus Track) La Joya Del Pacífico"
+        ]
+      }
     ]
   },
   {
@@ -846,13 +1225,18 @@
     "genero": ["Latin"],
     "tamano": "12 pulgadas",
     "portada": "images/bachatarosa_portada.jpg",
-    "canciones side 1": [
-      "Rosalia", "Como Abeja Al Panal", "Carta De Amor", 
-      "Estrellitas Y Duendes", "A Pedir Su Mano"
-    ],
-    "canciones side 2": [
-      "La Bilirrubina", "Burbujas De Amor", "Bachata Rosa",
-      "Reforestame", "Acompañeme Civil"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Rosalia", "Como Abeja Al Panal", "Carta De Amor", "Estrellitas Y Duendes",
+          "A Pedir Su Mano"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["La Bilirrubina", "Burbujas De Amor", "Bachata Rosa", "Reforestame", "Acompañeme Civil"]
+      }
     ]
   },
   {
@@ -863,17 +1247,29 @@
     "genero": ["Rock"],
     "tamano": "12 pulgadas",
     "portada": "images/kissworld_portada.jpg",
-    "canciones side A": [
-      "Crazy Crazy Nights", "Rock And Roll All Nite", "I Was Made For Lovin' You", "God Gave Rock 'N' Roll To You II"
-    ],
-    "canciones side B": [
-      "Detroit Rock City", "Beth", "Lick It Up", "Heaven's On Fire", "Tears Are Falling"
-    ],
-    "canciones side C": [
-      "Unholy", "Hard Luck Woman", "Psycho Circus", "Shout It Out Loud", "Calling Dr. Love", "Christine Sixteen"
-    ],
-    "canciones side D": [
-      "Love Gun", "Shandi", "I´m A Legend Tonight", "Modern Day Delilah", "Hell Or Hallelujah"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Crazy Crazy Nights", "Rock And Roll All Nite", "I Was Made For Lovin' You",
+          "God Gave Rock 'N' Roll To You II"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["Detroit Rock City", "Beth", "Lick It Up", "Heaven's On Fire", "Tears Are Falling"]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Unholy", "Hard Luck Woman", "Psycho Circus", "Shout It Out Loud", "Calling Dr. Love",
+          "Christine Sixteen"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": ["Love Gun", "Shandi", "I´m A Legend Tonight", "Modern Day Delilah", "Hell Or Hallelujah"]
+      }
     ]
   },
   {
@@ -884,11 +1280,15 @@
     "genero": ["Electronic", "Rock", "Latin", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/dobleopuesto_portada.jpg",
-    "canciones side 1": [
-      "Doble Opuesto", "Placer", "En Lugares", "Desiertos", "Que Va A Suceder"
-    ],
-    "canciones side 2": [
-      "Prisioneros De La Piel", "A Veces", "Angie", "Sasha", "Solo Ideales"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Doble Opuesto", "Placer", "En Lugares", "Desiertos", "Que Va A Suceder"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Prisioneros De La Piel", "A Veces", "Angie", "Sasha", "Solo Ideales"]
+      }
     ]
   },
   {
@@ -899,11 +1299,18 @@
     "genero": ["Electronic", "Rock", "Latin", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/laley_portada.jpg",
-    "canciones side 1": [
-      "Tejedores De Ilusión", "Auto-Ruta (Feel The Skin)", "Si Tú No Estás Aquí", "deCadencia", "Por Un Binocular"
-    ],
-    "canciones side 2": [
-      "Roces", "I.L.U.", "Bon Voyage", "Plegarias", "Proyecto Ser"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Tejedores De Ilusión", "Auto-Ruta (Feel The Skin)", "Si Tú No Estás Aquí", "deCadencia",
+          "Por Un Binocular"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Roces", "I.L.U.", "Bon Voyage", "Plegarias", "Proyecto Ser"]
+      }
     ]
   },
   {
@@ -914,11 +1321,18 @@
     "genero": ["Latin"],
     "tamano": "12 pulgadas",
     "portada": "images/30años_portada.jpg",
-    "canciones side A": [
-      "Medley Cumbias", "Medley Merequetengues", "Medley de Boleros 1", "Medley Cumbias 4"
-    ],
-    "canciones side B": [
-      "Medley Cumbias N°4", "Seleccion de Merequetengues", "Seleccion de Boleros 2", "Medley Cumbias N°5"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": ["Medley Cumbias", "Medley Merequetengues", "Medley de Boleros 1", "Medley Cumbias 4"]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Medley Cumbias N°4", "Seleccion de Merequetengues", "Seleccion de Boleros 2",
+          "Medley Cumbias N°5"
+        ]
+      }
     ]
   },
   {
@@ -929,11 +1343,15 @@
     "genero": ["Rock"],
     "tamano": "12 pulgadas",
     "portada": "images/untitled_portada.jpg",
-    "canciones side A": [
-      "Black Dog", "Rock And Roll", "The Battle Of Evermore", "Stairway To Heaven"
-    ],
-    "canciones side B": [
-      "Misty Mountain Hop", "Four Sticks", "Going To California", "When The Levee Breaks"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": ["Black Dog", "Rock And Roll", "The Battle Of Evermore", "Stairway To Heaven"]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["Misty Mountain Hop", "Four Sticks", "Going To California", "When The Levee Breaks"]
+      }
     ]
   },
   {
@@ -944,13 +1362,22 @@
     "genero": ["Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/leonardofavio_portada.jpg",
-    "canciones side 1": [
-      "Asi Es Carolita", "Amanecer Y La Espera", "Ella... Ella Ya Me Olvido (Yo La Recuerdo Ahora)", 
-      "Ni El Clavel, Ni La Rosa", "Fuiste Mia Un Verano"
-    ],
-    "canciones side 2": [
-      "No Ser Dios Y Cuidarlos", "Quiero Aprender De Memoria", "Para Saber Como Es La Soledad", "Anny",
-      "Alguna Vez Una Cancion", "O Quizas Simplemente Le Regale Una Rosa"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": [
+          "Asi Es Carolita", "Amanecer Y La Espera",
+          "Ella... Ella Ya Me Olvido (Yo La Recuerdo Ahora)", "Ni El Clavel, Ni La Rosa",
+          "Fuiste Mia Un Verano"
+        ]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "No Ser Dios Y Cuidarlos", "Quiero Aprender De Memoria", "Para Saber Como Es La Soledad",
+          "Anny", "Alguna Vez Una Cancion", "O Quizas Simplemente Le Regale Una Rosa"
+        ]
+      }
     ]
   },
   {
@@ -961,11 +1388,15 @@
     "genero": ["Electronic"],
     "tamano": "12 pulgadas",
     "portada": "images/lime_portada.jpg",
-    "canciones side 1": [
-      "Angel Eyes", "Babe, We're Gonna Love Tonight", "Come And Get Your Love"
-    ],
-    "canciones side 2": [
-      "Unexpected Lovers", "Your Love", "Guilty"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Angel Eyes", "Babe, We're Gonna Love Tonight", "Come And Get Your Love"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": ["Unexpected Lovers", "Your Love", "Guilty"]
+      }
     ]
   },
   {
@@ -976,18 +1407,32 @@
     "genero": ["Rock", "Latin"],
     "tamano": "12 pulgadas",
     "portada": "images/antologia_portada.jpg",
-    "canciones side A": [
-      "Las Cosas Que Cambié y Dejé Por Ti", "Canción Para Mañana", "No Me Hables de Sufrir",
-      "Cura de Espanto", "Ven Aquí"
-    ],
-    "canciones side B": [
-      "Ahora Que No Estás", "Sueño Con Serpientes", "Miéntele", "Llueve Sobre La Ciudad", "Miño"
-    ],
-    "canciones side C": [
-      "Ángel Para Un Final", "Nada Nuevo Bajo El Sol", "La Exiliada Del Sur", "Y Volveré", "Si Estás Pensando Mal De Mi"
-    ],
-    "canciones side D": [
-      "Bailando Solo", "Llueve Sobre La Ciudad (AlduMix)", "Pobre Corazón", "Dime Quien", "Get It On"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Las Cosas Que Cambié y Dejé Por Ti", "Canción Para Mañana", "No Me Hables de Sufrir",
+          "Cura de Espanto", "Ven Aquí"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["Ahora Que No Estás", "Sueño Con Serpientes", "Miéntele", "Llueve Sobre La Ciudad", "Miño"]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Ángel Para Un Final", "Nada Nuevo Bajo El Sol", "La Exiliada Del Sur", "Y Volveré",
+          "Si Estás Pensando Mal De Mi"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Bailando Solo", "Llueve Sobre La Ciudad (AlduMix)", "Pobre Corazón", "Dime Quien",
+          "Get It On"
+        ]
+      }
     ]
   },
   {
@@ -998,13 +1443,21 @@
     "genero": ["Rock", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/vozdelos80_portada.jpg",
-    "canciones side A": [
-      "La Voz De Los '80", "Brigada De Negro", "Latinoamérica Es Un Pueblo Al Sur De Estados Unidos", 
-      "Eve-Evelyn", "Sexo"
-    ],
-    "canciones side B": [
-      "¿Quien Mató A Marilyn?", "Paramar", "No Necesitamos Banderas", 
-      "Mentalidad Televisiva", "Nunca Quedas Mal Con Nadie"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "La Voz De Los '80", "Brigada De Negro",
+          "Latinoamérica Es Un Pueblo Al Sur De Estados Unidos", "Eve-Evelyn", "Sexo"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "¿Quien Mató A Marilyn?", "Paramar", "No Necesitamos Banderas", "Mentalidad Televisiva",
+          "Nunca Quedas Mal Con Nadie"
+        ]
+      }
     ]
   },
   {
@@ -1015,12 +1468,18 @@
     "genero": ["Rock", "Pop"],
     "tamano": "12 pulgadas",
     "portada": "images/lucybell_portada.jpg",
-    "canciones side 1": [
-      "De Sudor Y Ternura", "Mataz", "Lunas", "Vete", "Flotar Es Caer"
-    ],
-    "canciones side 2": [
-      "Que No Me Vengan Con Paraísos", "Viajar", "Caballos De Histeria", 
-      "Carnaval", "Sembrando En El Mar", "Cuando Respiro En Tu Boca"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["De Sudor Y Ternura", "Mataz", "Lunas", "Vete", "Flotar Es Caer"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "Que No Me Vengan Con Paraísos", "Viajar", "Caballos De Histeria", "Carnaval",
+          "Sembrando En El Mar", "Cuando Respiro En Tu Boca"
+        ]
+      }
     ]
   },
   {
@@ -1031,12 +1490,18 @@
     "genero": ["Latin"],
     "tamano": "12 pulgadas",
     "portada": "images/luisinlandaez_portada.jpg",
-    "canciones side 1": [
-      "Palmaditas", "El Modulo", "Tu No Me Quieres", "La Piragua", "Lucerito", "Cumbia De Melao"
-    ],
-    "canciones side 2": [
-      "La Banda Dominguera", "Mariluna", "El Venezolano", 
-      "Se Me Crispa La Piel", "Macondo", "Cuando Respiro En Tu Boca"
+    "lados": [
+      {
+        "nombre": "Lado 1",
+        "canciones": ["Palmaditas", "El Modulo", "Tu No Me Quieres", "La Piragua", "Lucerito", "Cumbia De Melao"]
+      },
+      {
+        "nombre": "Lado 2",
+        "canciones": [
+          "La Banda Dominguera", "Mariluna", "El Venezolano", "Se Me Crispa La Piel", "Macondo",
+          "Cuando Respiro En Tu Boca"
+        ]
+      }
     ]
   },
   {
@@ -1047,11 +1512,18 @@
     "genero": ["Latin Pop Rock"],
     "tamano": "12 pulgadas",
     "portada": "images/nicole20años_portada.jpg",
-    "canciones side A": [
-      "Viaje Infinito", "Esperando Nada", "Talvez Me Estoy Enamorando", "Sigo Buscándote", "Noche"
-    ],
-    "canciones side B": [
-      "El Camino", "Lágrimas De Sal", "Despiértame", "Dame Luz", "Hoy"
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Viaje Infinito", "Esperando Nada", "Talvez Me Estoy Enamorando", "Sigo Buscándote",
+          "Noche"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": ["El Camino", "Lágrimas De Sal", "Despiértame", "Dame Luz", "Hoy"]
+      }
     ]
   }
 ]
