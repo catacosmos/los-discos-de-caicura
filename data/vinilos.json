@@ -1525,5 +1525,237 @@
         "canciones": ["El Camino", "Lágrimas De Sal", "Despiértame", "Dame Luz", "Hoy"]
       }
     ]
-  }
+  },
+    {
+      "titulo": "You’re Everything to Me / Last Night",
+      "artista": "Boris Gardiner",
+      "año_original": 1986,
+      "año_edicion": 1986,
+      "genero": "Reggae",
+      "tamano": [
+        "7 pulgadas",
+        "45 rpm"
+      ],
+      "sello": "Revue",
+      "numero_catalogo": "REV 735",
+      "portada": "images/boris-gardiner-rev-735.jpg",
+      "lados": [
+        {
+          "nombre": "Lado A",
+          "canciones": [
+            "You’re Everything to Me"
+          ]
+        },
+        {
+          "nombre": "Lado B",
+          "canciones": [
+            "Last Night"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "La gente es extraña / Ob-La-Di, Ob-La-Da",
+      "artista": "Conexión Número Cinco",
+      "año_original": 1969,
+      "año_edicion": 1969,
+      "genero": "Rock",
+      "tamano": [
+        "7 pulgadas",
+        "45 rpm"
+      ],
+      "sello": "RCA Victor",
+      "numero_catalogo": "94-0642",
+      "portada": "images/conexion-numero-cinco-94-0642.jpg",
+      "lados": [
+        {
+          "nombre": "",
+          "canciones": [
+            "La gente es extraña",
+            "Ob-La-Di, Ob-La-Da"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Popcorn / En el cine (At the Movies)",
+      "artista": "Hot Butter",
+      "año_original": 1972,
+      "año_edicion": null,
+      "genero": "Electronic",
+      "tamano": [
+        "7 pulgadas",
+        "45 rpm"
+      ],
+      "sello": "RCA Victor",
+      "numero_catalogo": "MUS-1458",
+      "portada": "images/hot-butter-mus-1458.jpg",
+      "lados": [
+        {
+          "nombre": "",
+          "canciones": [
+            "Popcorn",
+            "En el cine (At the Movies)"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Poquita fe / Sabor a mí",
+      "artista": "Los Panchos",
+      "año_original": null,
+      "año_edicion": null,
+      "genero": "Bolero",
+      "tamano": [
+        "7 pulgadas",
+        "45 rpm"
+      ],
+      "sello": "Columbia",
+      "numero_catalogo": "SG 227",
+      "portada": "images/los-panchos-sg-227.jpg",
+      "lados": [
+        {
+          "nombre": "Lado 1",
+          "canciones": [
+            "Poquita fe"
+          ]
+        },
+        {
+          "nombre": "Lado 2",
+          "canciones": [
+            "Sabor a mí"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Al pasar esa edad / Tú me engañas",
+      "artista": "Los Red Juniors",
+      "año_original": null,
+      "año_edicion": null,
+      "genero": "Rock",
+      "tamano": [
+        "7 pulgadas",
+        "45 rpm"
+      ],
+      "sello": "Polydor",
+      "numero_catalogo": "615004",
+      "portada": "images/los-red-juniors-615004.jpg",
+      "lados": [
+        {
+          "nombre": "Lado 1",
+          "canciones": [
+            "Al pasar esa edad"
+          ]
+        },
+        {
+          "nombre": "Lado 2",
+          "canciones": [
+            "Tú me engañas"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Soley Soley / Me recuerda",
+      "artista": "Middle of the Road",
+      "año_original": 1971,
+      "año_edicion": null,
+      "genero": "Pop",
+      "tamano": [
+        "7 pulgadas",
+        "45 rpm"
+      ],
+      "sello": "RCA Victor",
+      "numero_catalogo": "PM-3599",
+      "portada": "images/middle-of-the-road-pm-3599.jpg",
+      "lados": [
+        {
+          "nombre": "",
+          "canciones": [
+            "Soley Soley",
+            "Me recuerda"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Hoy canto por cantar / Me estás buscando",
+      "artista": "Nydia Caro",
+      "año_original": 1974,
+      "año_edicion": null,
+      "genero": "Pop",
+      "tamano": [
+        "7 pulgadas",
+        "45 rpm"
+      ],
+      "sello": "Alhambra",
+      "numero_catalogo": "MO-181",
+      "portada": "images/nydia-caro-mo-181.jpg",
+      "lados": [
+        {
+          "nombre": "Lado A",
+          "canciones": [
+            "Hoy canto por cantar"
+          ]
+        },
+        {
+          "nombre": "Lado B",
+          "canciones": [
+            "Me estás buscando"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Me gustas tal como eres / Teléfono",
+      "artista": "Sheena Easton y Luis Miguel",
+      "año_original": 1984,
+      "año_edicion": null,
+      "genero": "Balada",
+      "tamano": [
+        "7 pulgadas",
+        "45 rpm"
+      ],
+      "sello": "EMI",
+      "numero_catalogo": "01.21.2334",
+      "portada": "images/sheena-easton-luis-miguel-01-21-2334.jpg",
+      "lados": [
+        {
+          "nombre": "Lado A",
+          "canciones": [
+            "Me gustas tal como eres"
+          ]
+        },
+        {
+          "nombre": "Lado B",
+          "canciones": [
+            "Teléfono"
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Está dormida / A quién (Hurt)",
+      "artista": "Yaco Monti",
+      "año_original": 1967,
+      "año_edicion": null,
+      "genero": "Balada",
+      "tamano": [
+        "7 pulgadas",
+        "45 rpm"
+      ],
+      "sello": "Odeon",
+      "numero_catalogo": "15068",
+      "portada": "images/yaco-monti-15068.jpg",
+      "lados": [
+        {
+          "nombre": "",
+          "canciones": [
+            "Está dormida",
+            "A quién (Hurt)"
+          ]
+        }
+      ]
+    }
 ]
