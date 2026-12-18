@@ -219,7 +219,7 @@ function aplicarFiltros() {
     } else if (sortOption === "anio-desc") {
       return (b.año_original || 0) - (a.año_original || 0); 
     } else {
-      return artistaA.localeCompare(artistaB);
+      return artistaA.localeCompare(artistaB) || tituloA.localeCompare(tituloB);
     }
   });
 
