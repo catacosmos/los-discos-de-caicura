@@ -17,7 +17,7 @@ function normalizarTexto(texto) {
 
 async function cargarData() {
   try {
-    const response = await fetch("data/vinilos.json?v=sencillos");
+    const response = await fetch("data/vinilos.json?v=sencillos-verificados");
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }

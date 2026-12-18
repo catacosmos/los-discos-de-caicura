@@ -1569,9 +1569,14 @@
       "portada": "images/conexion-numero-cinco-94-0642.jpg",
       "lados": [
         {
-          "nombre": "",
+          "nombre": "Lado A",
           "canciones": [
-            "La gente es extraña",
+            "La gente es extraña"
+          ]
+        },
+        {
+          "nombre": "Lado B",
+          "canciones": [
             "Ob-La-Di, Ob-La-Da"
           ]
         }
@@ -1581,7 +1586,7 @@
       "titulo": "Popcorn / En el cine (At the Movies)",
       "artista": "Hot Butter",
       "año_original": 1972,
-      "año_edicion": null,
+      "año_edicion": 1972,
       "genero": "Electronic",
       "tamano": [
         "7 pulgadas",
@@ -1592,9 +1597,14 @@
       "portada": "images/hot-butter-mus-1458.jpg",
       "lados": [
         {
-          "nombre": "",
+          "nombre": "Lado A",
           "canciones": [
-            "Popcorn",
+            "Popcorn"
+          ]
+        },
+        {
+          "nombre": "Lado B",
+          "canciones": [
             "En el cine (At the Movies)"
           ]
         }
@@ -1660,7 +1670,7 @@
       "titulo": "Soley Soley / Me recuerda",
       "artista": "Middle of the Road",
       "año_original": 1971,
-      "año_edicion": null,
+      "año_edicion": 1971,
       "genero": "Pop",
       "tamano": [
         "7 pulgadas",
@@ -1671,9 +1681,14 @@
       "portada": "images/middle-of-the-road-pm-3599.jpg",
       "lados": [
         {
-          "nombre": "",
+          "nombre": "Lado A",
           "canciones": [
-            "Soley Soley",
+            "Soley Soley"
+          ]
+        },
+        {
+          "nombre": "Lado B",
+          "canciones": [
             "Me recuerda"
           ]
         }
@@ -1683,7 +1698,7 @@
       "titulo": "Hoy canto por cantar / Me estás buscando",
       "artista": "Nydia Caro",
       "año_original": 1974,
-      "año_edicion": null,
+      "año_edicion": 1974,
       "genero": "Pop",
       "tamano": [
         "7 pulgadas",
@@ -1711,7 +1726,7 @@
       "titulo": "Me gustas tal como eres / Teléfono",
       "artista": "Sheena Easton y Luis Miguel",
       "año_original": 1984,
-      "año_edicion": null,
+      "año_edicion": 1984,
       "genero": "Balada",
       "tamano": [
         "7 pulgadas",
