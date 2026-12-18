@@ -99,7 +99,6 @@ function abrirModal(v) {
 
   const anioOriginal = v.año_original || "N/A";
   const anioEdicion = v.año_edicion || "N/A";
-  const decadaMostrar = v.decada;
   
   const generoMostrar = Array.isArray(v.genero) ? v.genero.join(", ") : (v.genero || 'N/A');
   const tamanoMostrar = Array.isArray(v.tamano) ? v.tamano.join(", ") : (v.tamano || 'N/A');
@@ -118,7 +117,7 @@ function abrirModal(v) {
         <div>
           <h2>${v.titulo}</h2>
           <p><strong>Artista:</strong> ${v.artista}</p>
-          <p><strong>Lanzamiento original:</strong> ${anioOriginal} (${decadaMostrar})</p>
+          <p><strong>Lanzamiento original:</strong> ${anioOriginal}</p>
           <p><strong>Año de esta edición:</strong> ${anioEdicion}</p>
           <p><strong>Género:</strong> ${generoMostrar}</p>
           <p><strong>Tamaño:</strong> ${tamanoMostrar}</p> 
