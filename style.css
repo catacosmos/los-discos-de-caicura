@@ -47,9 +47,18 @@ header p { font-style: italic; color: #999; margin-top: 10px; }
   border-bottom: 1px solid #333;
 }
 
-#search-input {
+.search-controls {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
   flex-grow: 1;
-  max-width: 400px;
+  min-width: 0;
+  max-width: 520px;
+}
+
+#search-input {
+  flex: 1;
+  min-width: 0;
   padding: 12px 20px;
   border-radius: 25px; /* Bordes redondeados modernos */
   background: #252525;
@@ -65,7 +74,7 @@ header p { font-style: italic; color: #999; margin-top: 10px; }
   box-shadow: 0 0 8px rgba(241, 196, 15, 0.4); 
 }
 
-#btn-toggle-filtros {
+#btn-toggle-filtros, #btn-borrar-busqueda {
   background-color: #252525;
   color: #f1c40f;
   border: 1px solid #555;
@@ -77,7 +86,7 @@ header p { font-style: italic; color: #999; margin-top: 10px; }
   transition: all 0.3s ease;
 }
 
-#btn-toggle-filtros:hover, #btn-toggle-filtros.activo {
+#btn-toggle-filtros:hover, #btn-toggle-filtros.activo, #btn-borrar-busqueda:hover {
   background-color: #333;
   border-color: #f1c40f;
 }
@@ -292,7 +301,7 @@ footer strong { color: #888; text-transform: none; font-weight: normal; letter-s
     flex-direction: column;
     padding: 15px;
   }
-  #search-input {
+  .search-controls {
     max-width: 100%;
   }
   .filtros-grid {
