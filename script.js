@@ -17,7 +17,7 @@ function normalizarTexto(texto) {
 
 async function cargarData() {
   try {
-    const response = await fetch("data/vinilos.json?v=sencillos-verificados");
+    const response = await fetch("data/vinilos.json?v=ediciones-2026-12");
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
@@ -115,14 +115,18 @@ function abrirModal(v) {
 
   content.innerHTML = `
       <div class="modal-grid">
-        <img src="${v.portada}" alt="Portada de ${v.titulo}" onerror="this.onerror=null; this.src='images/default-vinyl.png';">
+        <div>
+          <img src="${v.portada}" alt="Portada de ${v.titulo}" onerror="this.onerror=null; this.src='images/default-vinyl.png';">
+          ${v.contraportada ? `<p><a href="${v.contraportada}" target="_blank" rel="noopener">Ver contraportada del vinilo</a></p>` : ""}
+        </div>
         <div>
           <h2>${v.titulo}</h2>
           <p><strong>Artista:</strong> ${v.artista}</p>
           <p><strong>Lanzamiento original:</strong> ${anioOriginal}</p>
           <p><strong>Año de esta edición:</strong> ${anioEdicion}</p>
           <p><strong>Género:</strong> ${generoMostrar}</p>
-          <p><strong>Tamaño:</strong> ${tamanoMostrar}</p> 
+          <p><strong>Tamaño:</strong> ${tamanoMostrar}</p>
+          <div class="edition-details"></div>
           <hr>
           <h3>Tracklist:</h3>
           <div class="tracklist-container">
@@ -132,6 +136,21 @@ function abrirModal(v) {
       </div>
     `;
   
+  const editionDetails = content.querySelector(".edition-details");
+  for (const [label, value] of [
+    ["Sello", v.sello],
+    ["Número de catálogo", v.numero_catalogo],
+    ["Código de barras", v.codigo_barras],
+    ["Detalles de la edición", v.notas_edicion]
+  ]) {
+    if (!value) continue;
+    const field = document.createElement("p");
+    const heading = document.createElement("strong");
+    heading.textContent = label + ": ";
+    field.append(heading, String(value));
+    editionDetails.append(field);
+  }
+
   modal.classList.add("show");
 }
 

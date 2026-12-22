@@ -1512,6 +1512,10 @@
     "genero": ["Latin Pop Rock"],
     "tamano": "12 pulgadas",
     "portada": "images/nicole20años_portada.jpg",
+    "contraportada": "images/nicole-20-anos-contraportada.jpg",
+    "sello": "Chika Entertainment",
+    "notas_edicion": "Grabado en vivo el 29 de octubre de 2009 en el Teatro Nescafé de las Artes, Santiago.",
+    "fuente_edicion": "https://www.portaldisc.com/contenido/disco-nicole-20-anos",
     "lados": [
       {
         "nombre": "Lado A",
@@ -1772,5 +1776,740 @@
           ]
         }
       ]
-    }
+    },
+  {
+    "titulo": "The Immaculate Collection",
+    "artista": "Madonna",
+    "año_original": 1990,
+    "año_edicion": 2018,
+    "genero": "Pop",
+    "tamano": [
+      "12 pulgadas",
+      "2 LP"
+    ],
+    "sello": "Warner Records / Rhino",
+    "numero_catalogo": "R1 26440",
+    "portada": "images/madonna-immaculate-603497859344.jpg",
+    "fuente_edicion": "https://www.hhv.de/en/records/item/madonna-the-immaculate-collection-587696",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Holiday",
+          "Lucky Star",
+          "Borderline",
+          "Like a Virgin"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Material Girl",
+          "Crazy for You",
+          "Into the Groove",
+          "Live to Tell"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Papa Don't Preach",
+          "Open Your Heart",
+          "La Isla Bonita",
+          "Like a Prayer"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Express Yourself",
+          "Cherish",
+          "Vogue",
+          "Justify My Love",
+          "Rescue Me"
+        ]
+      }
+    ],
+    "codigo_barras": "603497859344"
+  },
+  {
+    "titulo": "True Blue",
+    "artista": "Madonna",
+    "año_original": 1986,
+    "año_edicion": 1986,
+    "genero": "Pop",
+    "tamano": "12 pulgadas",
+    "sello": "Sire",
+    "numero_catalogo": "38.066",
+    "portada": "images/madonna-true-blue-38066.jpg",
+    "fuente_edicion": "https://dromedariodiscos.com/produtos/lp-madonna-true-blue-pbtct/",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Papa Don't Preach",
+          "Open Your Heart",
+          "White Heat",
+          "Live to Tell"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Where's the Party",
+          "True Blue",
+          "La Isla Bonita",
+          "Jimmy Jimmy",
+          "Love Makes the World Go Round"
+        ]
+      }
+    ],
+    "notas_edicion": "Edición brasileña."
+  },
+  {
+    "titulo": "Collected",
+    "artista": "Marvin Gaye",
+    "año_original": 2014,
+    "año_edicion": null,
+    "genero": "Funk/Soul",
+    "tamano": [
+      "12 pulgadas",
+      "2 LP"
+    ],
+    "sello": "Music On Vinyl",
+    "numero_catalogo": "MOVLP1818",
+    "portada": "images/marvin-gaye-collected-movlp1818.jpg",
+    "fuente_edicion": "https://www.musiconvinyl.com/products/collected-marvin-gaye",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "(I'm Afraid) The Masquerade Is Over",
+          "Let Your Conscience Be Your Guide",
+          "Hitch Hike",
+          "Pride and Joy",
+          "Can I Get a Witness",
+          "Once Upon a Time (con Mary Wells)",
+          "Stubborn Kind of Fellow",
+          "How Sweet It Is (To Be Loved by You)"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "It Takes Two (con Kim Weston)",
+          "I'll Be Doggone",
+          "Ain't That Peculiar",
+          "Ain't No Mountain High Enough (con Tammi Terrell)",
+          "I Heard It Through the Grapevine",
+          "Ain't Nothing Like the Real Thing (con Tammi Terrell)",
+          "You're All I Need to Get By (con Tammi Terrell)",
+          "Too Busy Thinking About My Baby"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "What's Going On",
+          "Mercy Mercy Me (The Ecology)",
+          "Inner City Blues (Make Me Wanna Holler)",
+          "Trouble Man",
+          "Let's Get It On",
+          "You Are Everything (con Diana Ross)"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Distant Lover",
+          "I Want You",
+          "Got to Give It Up",
+          "Heavy Love Affair",
+          "Sexual Healing",
+          "Sanctified Lady"
+        ]
+      }
+    ],
+    "notas_edicion": "Doble LP de 180 g. La carátula no identifica el año de prensado."
+  },
+  {
+    "titulo": "Addams Groove",
+    "artista": "Hammer",
+    "año_original": 1991,
+    "año_edicion": 1991,
+    "genero": "Hip Hop",
+    "tamano": [
+      "12 pulgadas",
+      "33⅓ rpm"
+    ],
+    "sello": "Capitol Records",
+    "numero_catalogo": "V-15801",
+    "portada": "images/hammer-addams-groove-v15801.jpg",
+    "fuente_edicion": "https://ticro.com/en/products/h00003042",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Addams Groove (LP Version)"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Addams Groove (Instrumental)"
+        ]
+      }
+    ],
+    "codigo_barras": "077771580116"
+  },
+  {
+    "titulo": "Their Ultimate Collection",
+    "artista": "Men at Work",
+    "año_original": 2024,
+    "año_edicion": 2024,
+    "genero": [
+      "Rock",
+      "Pop"
+    ],
+    "tamano": "12 pulgadas",
+    "sello": "Sony Music",
+    "numero_catalogo": "19802880991",
+    "portada": "images/men-at-work-ultimate-19802880991.jpg",
+    "fuente_edicion": "https://www.thevinylstore.com.au/products/men-at-work-their-ultimate-collection-vinyl-lp",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Down Under",
+          "Everything I Need",
+          "Be Good Johnny",
+          "Dr. Heckyll & Mr. Jive",
+          "I Can See It in Your Eyes",
+          "Man With Two Hearts",
+          "F-19 (Instrumental)"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Who Can It Be Now?",
+          "Overkill",
+          "Shintaro",
+          "It's a Mistake",
+          "Maria",
+          "Underground",
+          "Looking for Jack (Colin Hay)"
+        ]
+      }
+    ],
+    "codigo_barras": "198028809917"
+  },
+  {
+    "titulo": "…And Justice for All",
+    "artista": "Metallica",
+    "año_original": 1988,
+    "año_edicion": 2018,
+    "genero": "Metal",
+    "tamano": [
+      "12 pulgadas",
+      "2 LP"
+    ],
+    "sello": "Blackened Recordings",
+    "numero_catalogo": "BLCKND007R-1",
+    "portada": "images/metallica-justice-blcknd007r1.jpg",
+    "fuente_edicion": "https://disciplinaryrecords.com/products/metallica-and-justice-for-all",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Blackened",
+          "…And Justice for All"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Eye of the Beholder",
+          "One"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "The Shortest Straw",
+          "Harvester of Sorrow",
+          "The Frayed Ends of Sanity"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "To Live Is to Die",
+          "Dyers Eve"
+        ]
+      }
+    ],
+    "codigo_barras": "858978005776",
+    "notas_edicion": "Remasterización en 2 LP de 180 g."
+  },
+  {
+    "titulo": "Metallica (The Black Album)",
+    "artista": "Metallica",
+    "año_original": 1991,
+    "año_edicion": 2021,
+    "genero": "Metal",
+    "tamano": [
+      "12 pulgadas",
+      "2 LP"
+    ],
+    "sello": "Blackened Recordings",
+    "numero_catalogo": "BLCKND008-1W",
+    "portada": "images/metallica-black-blcknd0081w.jpg",
+    "fuente_edicion": "https://www.metallihub.com/release/2273/guide/disclaimer.php",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Enter Sandman",
+          "Sad but True",
+          "Holier Than Thou"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "The Unforgiven",
+          "Wherever I May Roam",
+          "Don't Tread on Me"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Through the Never",
+          "Nothing Else Matters",
+          "Of Wolf and Man"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "The God That Failed",
+          "My Friend of Misery",
+          "The Struggle Within"
+        ]
+      }
+    ],
+    "codigo_barras": "850007452568",
+    "notas_edicion": "Edición estadounidense Walmart en vinilo marmolado Some Blacker."
+  },
+  {
+    "titulo": "Thriller",
+    "artista": "Michael Jackson",
+    "año_original": 1982,
+    "año_edicion": 2008,
+    "genero": [
+      "Pop",
+      "Funk/Soul"
+    ],
+    "tamano": [
+      "12 pulgadas",
+      "Picture disc"
+    ],
+    "sello": "Epic / Legacy",
+    "numero_catalogo": "88697353391",
+    "portada": "images/michael-jackson-thriller-88697353391.jpg",
+    "fuente_edicion": "https://www.ebay.com/itm/265860801222",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Wanna Be Startin' Somethin'",
+          "Baby Be Mine",
+          "The Girl Is Mine (con Paul McCartney)",
+          "Thriller"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Beat It",
+          "Billie Jean",
+          "Human Nature",
+          "P.Y.T. (Pretty Young Thing)",
+          "The Lady in My Life"
+        ]
+      }
+    ],
+    "codigo_barras": "886973533918",
+    "notas_edicion": "La imagen muestra el lado B del picture disc."
+  },
+  {
+    "titulo": "Atado a un sentimiento",
+    "artista": "Miguel Mateos / ZAS",
+    "año_original": 1987,
+    "año_edicion": null,
+    "genero": "Latin Pop Rock",
+    "tamano": "12 pulgadas",
+    "sello": "Sony Music Argentina",
+    "numero_catalogo": "TLP-90067",
+    "portada": "images/miguel-mateos-atado-889853633012.jpg",
+    "fuente_edicion": "https://www.vinilosbrieba.cl/miguel-mateos-atado-a-un-sentimiento",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Atado a un sentimiento",
+          "Vi luz y subí",
+          "Y, sin pensar",
+          "Dónde arde la ciudad",
+          "Los atacantes del amor"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Mal herido",
+          "Todos tienen algo que ocultar",
+          "No me dejes caer",
+          "Vas a perder tu amor",
+          "Todo es sexo por dinero"
+        ]
+      }
+    ],
+    "codigo_barras": "889853633012",
+    "notas_edicion": "Reedición argentina. TLP-90067 figura en el arte reproducido."
+  },
+  {
+    "titulo": "All or Nothing (The First Album)",
+    "artista": "Milli Vanilli",
+    "año_original": 1988,
+    "año_edicion": 1988,
+    "genero": [
+      "Pop",
+      "Electronic"
+    ],
+    "tamano": "12 pulgadas",
+    "sello": "Hansa",
+    "numero_catalogo": "LA-851",
+    "portada": "images/milli-vanilli-all-or-nothing-la851.jpg",
+    "fuente_edicion": "https://musitecadiscos.com/product/all-or-nothing-the-first-album/",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Can't You Feel My Love",
+          "Money",
+          "I'm Gonna Miss You",
+          "Boy in the Tree",
+          "Dance With a Devil",
+          "All or Nothing"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Baby Don't Forget My Number",
+          "Dream to Remember",
+          "Is It Love",
+          "Girl You Know It's True",
+          "Ma Baker"
+        ]
+      }
+    ],
+    "notas_edicion": "Edición mexicana de Hansa."
+  },
+  {
+    "titulo": "Very Best of Morrissey",
+    "artista": "Morrissey",
+    "año_original": 2011,
+    "año_edicion": null,
+    "genero": "Rock",
+    "tamano": [
+      "12 pulgadas",
+      "2 LP"
+    ],
+    "sello": "Major Minor / Parlophone",
+    "numero_catalogo": "SMLP 71",
+    "portada": "images/morrissey-very-best-smlp71.jpg",
+    "fuente_edicion": "https://www.musik-sammler.de/release/morrissey-very-best-of-2-lp-783603/",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "The Last of the Famous International Playboys",
+          "You're Gonna Need Someone on Your Side",
+          "The More You Ignore Me, the Closer I Get",
+          "Glamorous Glue",
+          "Girl Least Likely To"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Suedehead",
+          "Tomorrow",
+          "Boxers",
+          "My Love Life"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Break Up the Family",
+          "I've Changed My Plea to Guilty",
+          "Such a Little Thing Makes Such a Big Difference",
+          "Ouija Board, Ouija Board",
+          "Interesting Drug"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "November Spawned a Monster",
+          "Everyday Is Like Sunday",
+          "Interlude",
+          "Moonriver"
+        ]
+      }
+    ],
+    "notas_edicion": "Doble LP remasterizado, fabricado en la Unión Europea. La contraportada identifica a Parlophone como parte de Warner Music Group."
+  },
+  {
+    "titulo": "Nevermind",
+    "artista": "Nirvana",
+    "año_original": 1991,
+    "año_edicion": 2021,
+    "genero": "Rock",
+    "tamano": [
+      "12 pulgadas",
+      "7 pulgadas"
+    ],
+    "sello": "Geffen / UMe / Sub Pop",
+    "numero_catalogo": "3846123",
+    "portada": "images/nirvana-nevermind-3846123.jpg",
+    "fuente_edicion": "https://www.universal-music.de/nirvana/musik/nevermind-30th-anniversary-676303",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Smells Like Teen Spirit",
+          "In Bloom",
+          "Come as You Are",
+          "Breed",
+          "Lithium",
+          "Polly"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Territorial Pissings",
+          "Drain You",
+          "Lounge Act",
+          "Stay Away",
+          "On a Plain",
+          "Something in the Way"
+        ]
+      },
+      {
+        "nombre": "Lado C (7 pulgadas)",
+        "canciones": [
+          "Endless, Nameless"
+        ]
+      },
+      {
+        "nombre": "Lado D (7 pulgadas)",
+        "canciones": [
+          "Even in His Youth",
+          "Aneurysm"
+        ]
+      }
+    ],
+    "notas_edicion": "Edición del 30.º aniversario. Los lados C y D corresponden al sencillo de 7 pulgadas de la edición."
+  },
+  {
+    "titulo": "19 (Extended Version)",
+    "artista": "Paul Hardcastle",
+    "año_original": 1985,
+    "año_edicion": 1985,
+    "genero": "Electronic",
+    "tamano": [
+      "12 pulgadas",
+      "45 rpm"
+    ],
+    "sello": "Chrysalis",
+    "numero_catalogo": "CHS 12 2860",
+    "portada": "images/paul-hardcastle-19-chs122860.jpg",
+    "fuente_edicion": "https://www.fanfan1.com/products/detail.php?product_id=797866",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "19 (Extended Version)"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Fly by Night",
+          "Dolores"
+        ]
+      }
+    ],
+    "notas_edicion": "Sencillo británico."
+  },
+  {
+    "titulo": "Ten",
+    "artista": "Pearl Jam",
+    "año_original": 1991,
+    "año_edicion": 2017,
+    "genero": "Rock",
+    "tamano": "12 pulgadas",
+    "sello": "Epic",
+    "numero_catalogo": "88985376871",
+    "portada": "images/pearl-jam-ten-88985376871.jpg",
+    "fuente_edicion": "https://www.thevinylstore.com.au/products/pearl-jam-ten",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Once",
+          "Even Flow",
+          "Alive",
+          "Why Go",
+          "Black",
+          "Jeremy"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Oceans",
+          "Porch",
+          "Garden",
+          "Deep",
+          "Release"
+        ]
+      }
+    ],
+    "codigo_barras": "889853768714"
+  },
+  {
+    "titulo": "Actually",
+    "artista": "Pet Shop Boys",
+    "año_original": 1987,
+    "año_edicion": 1987,
+    "genero": [
+      "Electronic",
+      "Pop"
+    ],
+    "tamano": "12 pulgadas",
+    "sello": "EMI-Manhattan",
+    "numero_catalogo": "ELJ-46972",
+    "portada": "images/pet-shop-boys-actually-elj46972.jpg",
+    "fuente_edicion": "https://www.snowrecords.com/blogs/music-database/19182-pet-shop-boys-actually-elj-46972",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "One More Chance",
+          "What Have I Done to Deserve This?",
+          "Shopping",
+          "Rent",
+          "Hit Music"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "It Couldn't Happen Here",
+          "It's a Sin",
+          "I Want to Wake Up",
+          "Heart",
+          "King's Cross"
+        ]
+      }
+    ],
+    "codigo_barras": "077774697217"
+  },
+  {
+    "titulo": "Face Value",
+    "artista": "Phil Collins",
+    "año_original": 1981,
+    "año_edicion": null,
+    "genero": [
+      "Pop",
+      "Rock"
+    ],
+    "tamano": "12 pulgadas",
+    "sello": "WEA",
+    "numero_catalogo": "WEA 99 143",
+    "portada": "images/phil-collins-face-value-wea99143.jpg",
+    "fuente_edicion": "https://www.musik-sammler.de/release/phil-collins-face-value-lp-1751089/",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "In the Air Tonight",
+          "This Must Be Love",
+          "Behind the Lines",
+          "The Roof Is Leaking",
+          "Droned",
+          "Hand in Hand"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "I Missed Again",
+          "You Know What I Mean",
+          "Thunder and Lightning",
+          "I'm Not Moving",
+          "If Leaving Me Is Easy",
+          "Tomorrow Never Knows"
+        ]
+      }
+    ],
+    "notas_edicion": "Edición alemana WEA. El año de esta tirada queda sin confirmar."
+  },
+  {
+    "titulo": "No Jacket Required",
+    "artista": "Phil Collins",
+    "año_original": 1985,
+    "año_edicion": 1985,
+    "genero": [
+      "Pop",
+      "Rock"
+    ],
+    "tamano": "12 pulgadas",
+    "sello": "WEA",
+    "numero_catalogo": "251 699-1",
+    "portada": "images/phil-collins-no-jacket-wea2516991.jpg",
+    "fuente_edicion": "https://www.musik-sammler.de/release/phil-collins-no-jacket-required-lp-1304557/",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Sussudio",
+          "Only You Know and I Know",
+          "Long Long Way to Go",
+          "I Don't Wanna Know",
+          "One More Night"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Don't Lose My Number",
+          "Who Said I Would",
+          "Doesn't Anybody Stay Together Anymore",
+          "Inside Out",
+          "Take Me Home"
+        ]
+      }
+    ],
+    "codigo_barras": "02292516991",
+    "notas_edicion": "Edición alemana, fabricada por Record Service GmbH."
+  }
 ]
