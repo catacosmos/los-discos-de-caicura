@@ -4,6 +4,8 @@ This project is a website to help my dad organize his vinyl collection. It’s b
 
 ## Agregar un disco
 
+Busca en internet la portada frontal de la misma edición del vinilo. Usa las fotos de la colección solo como referencia y las contraportadas exclusivamente para verificar las canciones y su orden por lado. La ficha muestra el artista, el lanzamiento original, el año de esta edición, el género, el tamaño y las canciones.
+
 Guarda la portada en `images/` y agrega una entrada a la lista en [`data/vinilos.json`](data/vinilos.json). Usa la ruta relativa de la portada y un nombre de género que ya figure en el catálogo, como `Funk/Soul`. Para varios géneros, usa una lista como `["Rock", "Pop"]`.
 
 ```json
