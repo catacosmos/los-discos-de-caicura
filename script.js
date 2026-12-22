@@ -17,7 +17,7 @@ function normalizarTexto(texto) {
 
 async function cargarData() {
   try {
-    const response = await fetch("data/vinilos.json?v=portadas-revisadas");
+    const response = await fetch("data/vinilos.json?v=collected-2017");
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
