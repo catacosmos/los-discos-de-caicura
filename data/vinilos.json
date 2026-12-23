@@ -2416,5 +2416,891 @@
         ]
       }
     ]
+  },
+  {
+    "titulo": "Greatest Hits",
+    "artista": "Queen",
+    "año_original": 1981,
+    "año_edicion": 1981,
+    "genero": "Rock",
+    "tamano": "12 pulgadas",
+    "portada": "images/queen-gh-br-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Bohemian Rhapsody",
+          "Another One Bites the Dust",
+          "Love of My Life",
+          "Fat Bottomed Girls",
+          "Bicycle Race",
+          "You're My Best Friend",
+          "Don't Stop Me Now",
+          "Save Me"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Crazy Little Thing Called Love",
+          "Somebody to Love",
+          "Now I'm Here",
+          "Good Old-Fashioned Lover Boy",
+          "Play the Game",
+          "Killer Queen",
+          "Flash",
+          "We Will Rock You",
+          "We Are the Champions"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Greatest Hits II",
+    "artista": "Queen",
+    "año_original": 1991,
+    "año_edicion": 2016,
+    "genero": "Rock",
+    "tamano": "12 pulgadas",
+    "portada": "images/queen-gh-ii-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "A Kind of Magic",
+          "Under Pressure",
+          "Radio Ga Ga",
+          "I Want It All",
+          "I Want to Break Free"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Innuendo",
+          "It's a Hard Life",
+          "Breakthru",
+          "Who Wants to Live Forever"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Headlong",
+          "The Miracle",
+          "I'm Going Slightly Mad",
+          "The Invisible Man"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Hammer to Fall",
+          "Friends Will Be Friends",
+          "The Show Must Go On",
+          "One Vision"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Californication",
+    "artista": "Red Hot Chili Peppers",
+    "año_original": 1999,
+    "año_edicion": 1999,
+    "genero": "Rock alternativo",
+    "tamano": "12 pulgadas",
+    "portada": "images/rhcp-californication-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Around the World",
+          "Parallel Universe",
+          "Scar Tissue",
+          "Otherside"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Get on Top",
+          "Californication",
+          "Easily"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Porcelain",
+          "Emit Remmus",
+          "I Like Dirt",
+          "This Velvet Glove"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Savior",
+          "Purple Stain",
+          "Right on Time",
+          "Road Trippin'"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Ruido Blanco (En Vivo)",
+    "artista": "Soda Stereo",
+    "año_original": 1987,
+    "año_edicion": 1987,
+    "genero": "Rock en español",
+    "tamano": "12 pulgadas",
+    "portada": "images/soda-ruido-blanco-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Signos",
+          "Juego de seducción",
+          "Persiana americana",
+          "Sobredosis de TV"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Final caja negra",
+          "Cuando pase el temblor",
+          "Vita-Set",
+          "Prófugos"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Signos",
+    "artista": "Soda Stereo",
+    "año_original": 1986,
+    "año_edicion": 2015,
+    "genero": "Rock en español",
+    "tamano": "12 pulgadas",
+    "portada": "images/soda-signos-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Sin sobresaltos",
+          "El rito",
+          "Prófugos",
+          "No existes"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Persiana americana",
+          "En camino",
+          "Signos",
+          "Final caja negra"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Canción Animal",
+    "artista": "Soda Stereo",
+    "año_original": 1990,
+    "año_edicion": 2015,
+    "genero": "Rock en español",
+    "tamano": "12 pulgadas",
+    "portada": "images/soda-cancion-animal-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "(En) El séptimo día",
+          "Un millón de años luz",
+          "Canción animal",
+          "1990",
+          "Sueles dejarme solo"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "De música ligera",
+          "Hombre al agua",
+          "Entre caníbales",
+          "Té para tres",
+          "Cae el sol"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Never Can Say Goodbye",
+    "artista": "The Communards",
+    "año_original": 1987,
+    "año_edicion": 1987,
+    "genero": "Synth-pop",
+    "tamano": "12 pulgadas",
+    "portada": "images/communards-never-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Never Can Say Goodbye"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "’77 The Great Escape",
+          "Piece of Saxophone",
+          "I Do It All for You"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "The Doors",
+    "artista": "The Doors",
+    "año_original": 1967,
+    "año_edicion": 1985,
+    "genero": "Rock psicodélico",
+    "tamano": "12 pulgadas",
+    "portada": "images/doors-debut-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Break On Through (To the Other Side)",
+          "Soul Kitchen",
+          "The Crystal Ship",
+          "Twentieth Century Fox",
+          "Alabama Song (Whisky Bar)",
+          "Light My Fire"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Back Door Man",
+          "I Looked at You",
+          "End of the Night",
+          "Take It as It Comes",
+          "The End"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Greatest Hits",
+    "artista": "The Police",
+    "año_original": 1992,
+    "año_edicion": 2022,
+    "genero": "Rock",
+    "tamano": "12 pulgadas",
+    "portada": "images/police-greatest-hits-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Roxanne",
+          "Can't Stand Losing You",
+          "So Lonely",
+          "Message in a Bottle"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Walking on the Moon",
+          "The Bed's Too Big Without You",
+          "Don't Stand So Close to Me",
+          "De Do Do Do, De Da Da Da"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Every Little Thing She Does Is Magic",
+          "Invisible Sun",
+          "Spirits in the Material World",
+          "Synchronicity II"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Every Breath You Take",
+          "King of Pain",
+          "Wrapped Around Your Finger",
+          "Tea in the Sahara"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Under a Blood Red Sky",
+    "artista": "U2",
+    "año_original": 1983,
+    "año_edicion": 1983,
+    "genero": "Rock",
+    "tamano": "12 pulgadas",
+    "portada": "images/u2-under-a-blood-red-sky-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Gloria",
+          "11 O'Clock Tick Tock",
+          "I Will Follow",
+          "Party Girl"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Sunday Bloody Sunday",
+          "The Electric Co.",
+          "New Year's Day",
+          "40"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Sandro de América",
+    "artista": "Sandro",
+    "año_original": 1969,
+    "año_edicion": 1969,
+    "genero": "Balada",
+    "tamano": "12 pulgadas",
+    "portada": "images/sandro-de-america-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Palabras viejas",
+          "Al abrir la puerta",
+          "Rosa… Rosa",
+          "Dos solitarios",
+          "Hasta aquí llegó mi amor",
+          "Nada más"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Fácil de olvidar",
+          "Dame",
+          "El maniquí",
+          "Guitarras al viento",
+          "Cuando existe tanto amor",
+          "Por eso bebo"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Simon & Garfunkel's Greatest Hits",
+    "artista": "Simon & Garfunkel",
+    "año_original": 1972,
+    "año_edicion": null,
+    "genero": "Folk rock",
+    "tamano": "12 pulgadas",
+    "portada": "images/simon-garfunkel-hits-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Mrs. Robinson",
+          "For Emily, Whenever I May Find Her",
+          "The Boxer",
+          "The 59th Street Bridge Song (Feelin' Groovy)",
+          "The Sound of Silence",
+          "I Am a Rock",
+          "Scarborough Fair/Canticle"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Homeward Bound",
+          "Bridge over Troubled Water",
+          "America",
+          "Kathy's Song",
+          "El Condor Pasa (If I Could)",
+          "Bookends",
+          "Cecilia"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "World Power",
+    "artista": "Snap!",
+    "año_original": 1990,
+    "año_edicion": 1990,
+    "genero": "Eurodance",
+    "tamano": "12 pulgadas",
+    "portada": "images/snap-world-power-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "The Power",
+          "Ooops Up",
+          "Cult of Snap",
+          "Believe the Hype"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "I'm Gonna Get You (To Whom It May Concern)",
+          "Witness the Strength",
+          "Mary Had a Little Boy",
+          "Blasé Blasé"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Foot Loose & Fancy Free",
+    "artista": "Rod Stewart",
+    "año_original": 1977,
+    "año_edicion": 1977,
+    "genero": "Rock",
+    "tamano": "12 pulgadas",
+    "portada": "images/rod-foot-loose-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Hot Legs",
+          "You're Insane",
+          "You're in My Heart (The Final Acclaim)",
+          "Born Loose"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "You Keep Me Hangin' On",
+          "(If Loving You Is Wrong) I Don't Want to Be Right",
+          "You Got a Nerve",
+          "I Was Only Joking"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Out of Order",
+    "artista": "Rod Stewart",
+    "año_original": 1988,
+    "año_edicion": 1988,
+    "genero": "Rock",
+    "tamano": "12 pulgadas",
+    "portada": "images/rod-out-of-order-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Lost in You",
+          "The Wild Horse",
+          "Lethal Dose of Love",
+          "Forever Young",
+          "My Heart Can't Tell Me No"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Dynamite",
+          "Nobody Knows You When You're Down and Out",
+          "Crazy About Her",
+          "Try a Little Tenderness",
+          "When I Was Your Man"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Basta",
+    "artista": "Quilapayún",
+    "año_original": 1969,
+    "año_edicion": 1974,
+    "genero": "Nueva Canción Chilena",
+    "tamano": "12 pulgadas",
+    "portada": "images/quila-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "A la mina no voy",
+          "La muralla",
+          "La gaviota",
+          "Bella ciao",
+          "Coplas de baguala",
+          "Cueca de Balmaceda"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Por montañas y praderas",
+          "La carta",
+          "Carabina 30-30",
+          "Porque los pobres no tienen",
+          "Patrón",
+          "Basta ya!"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Collected",
+    "artista": "Robert Palmer",
+    "año_original": 2016,
+    "año_edicion": 2016,
+    "genero": "Pop rock",
+    "tamano": "12 pulgadas",
+    "portada": "images/robert-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Sneakin' Sally Through the Alley",
+          "Give Me an Inch",
+          "Which of Us Is the Fool",
+          "Man Smart, Woman Smarter",
+          "Every Kinda People",
+          "Best of Both Worlds",
+          "What's It Take?"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Bad Case of Loving You (Doctor, Doctor)",
+          "Can We Still Be Friends?",
+          "Johnny and Mary",
+          "Looking for Clues",
+          "Some Guys Have All the Luck",
+          "You Are in My System",
+          "You Can Have It (Take My Heart)"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Pride",
+          "Riptide",
+          "Addicted to Love",
+          "I Didn't Mean to Turn You On",
+          "Simply Irresistible",
+          "She Makes My Day",
+          "Change His Ways"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Mercy Mercy Me / I Want You",
+          "You Blow Me Away",
+          "Respect Yourself",
+          "Never Met a Dog (That Took to Me) (Vinegar Joe)",
+          "Some Like It Hot (The Power Station)",
+          "I'll Be Your Baby Tonight (feat. UB40)"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Santana's Greatest Hits",
+    "artista": "Santana",
+    "año_original": 1974,
+    "año_edicion": 1974,
+    "genero": "Rock latino",
+    "tamano": "12 pulgadas",
+    "portada": "images/santana-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Evil Ways",
+          "Jingo",
+          "Hope You're Feeling Better",
+          "Samba Pa Ti",
+          "Persuasion"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Black Magic Woman",
+          "Oye Como Va",
+          "Everything's Coming Our Way",
+          "Se a Cabo",
+          "Everybody's Everything"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "It's Time for Love",
+    "artista": "Teddy Pendergrass",
+    "año_original": 1981,
+    "año_edicion": null,
+    "genero": "Soul",
+    "tamano": "12 pulgadas",
+    "portada": "images/teddy-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "I Can't Live Without Your Love",
+          "You're My Latest, My Greatest Inspiration",
+          "Nine Times Out of Ten",
+          "Keep On Lovin' Me"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "It's Time for Love",
+          "She's Over Me",
+          "I Can't Leave Your Love Alone",
+          "You Must Live On"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Kiss Me, Kiss Me, Kiss Me",
+    "artista": "The Cure",
+    "año_original": 1987,
+    "año_edicion": 2016,
+    "genero": "Rock alternativo",
+    "tamano": "12 pulgadas",
+    "portada": "images/cure-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "The Kiss",
+          "Catch",
+          "Torture",
+          "If Only Tonight We Could Sleep"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Why Can't I Be You?",
+          "How Beautiful You Are…",
+          "The Snakepit",
+          "Hey You!!!"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Just Like Heaven",
+          "All I Want",
+          "Hot Hot Hot!!!",
+          "One More Time",
+          "Like Cockatoos"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Icing Sugar",
+          "The Perfect Girl",
+          "A Thousand Hours",
+          "Shiver and Shake",
+          "Fight"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Classics",
+    "artista": "The Doors",
+    "año_original": 1985,
+    "año_edicion": 1985,
+    "genero": "Rock psicodélico",
+    "tamano": "12 pulgadas",
+    "portada": "images/doors-classics-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Strange Days",
+          "Love Her Madly",
+          "Waiting for the Sun",
+          "My Eyes Have Seen You",
+          "Wild Child",
+          "The Crystal Ship",
+          "Five to One"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Roadhouse Blues (Live)",
+          "Land Ho!",
+          "I Can't See Your Face in My Mind",
+          "Peace Frog",
+          "The WASP (Texas Radio and the Big Beat)",
+          "The Unknown Soldier"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Weird Scenes Inside the Gold Mine",
+    "artista": "The Doors",
+    "año_original": 1972,
+    "año_edicion": 1972,
+    "genero": "Rock psicodélico",
+    "tamano": "12 pulgadas",
+    "portada": "images/doors-weird-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Break On Through (To the Other Side)",
+          "Strange Days",
+          "Shaman's Blues",
+          "Love Street",
+          "Peace Frog / Blue Sunday",
+          "The WASP (Texas Radio and the Big Beat)",
+          "End of the Night"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Love Her Madly",
+          "Spanish Caravan",
+          "Ship of Fools",
+          "The Spy",
+          "The End"
+        ]
+      },
+      {
+        "nombre": "Lado C",
+        "canciones": [
+          "Take It as It Comes",
+          "Running Blue",
+          "L.A. Woman",
+          "Five to One",
+          "Who Scared You",
+          "Don't Go No Further"
+        ]
+      },
+      {
+        "nombre": "Lado D",
+        "canciones": [
+          "Riders on the Storm",
+          "Maggie M'Gill",
+          "Horse Latitudes",
+          "When the Music's Over"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Blinding Lights",
+    "artista": "The Weeknd",
+    "año_original": 2019,
+    "año_edicion": 2021,
+    "genero": "Synth-pop",
+    "tamano": "12 pulgadas",
+    "portada": "images/weeknd-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "Blinding Lights"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "Blinding Lights"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Greatest Hits",
+    "artista": "The Who",
+    "año_original": 2017,
+    "año_edicion": 2017,
+    "genero": "Rock",
+    "tamano": "12 pulgadas",
+    "portada": "images/who-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "A Quick One, While He's Away",
+          "I Can't Explain",
+          "My Generation",
+          "Tattoo",
+          "I'm a Boy",
+          "Relax"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "I Can See for Miles",
+          "The Kids Are Alright",
+          "Sunrise",
+          "Whiskey Man",
+          "Substitute",
+          "So Sad About Us",
+          "Boris the Spider"
+        ]
+      }
+    ]
+  },
+  {
+    "titulo": "Tom Jones' Greatest Hits",
+    "artista": "Tom Jones",
+    "año_original": 1973,
+    "año_edicion": 1973,
+    "genero": "Pop",
+    "tamano": "12 pulgadas",
+    "portada": "images/tom-portada.jpg",
+    "lados": [
+      {
+        "nombre": "Lado A",
+        "canciones": [
+          "It's Not Unusual",
+          "I'll Never Fall in Love Again",
+          "What's New Pussycat?",
+          "Green, Green Grass of Home",
+          "Love Me Tonight"
+        ]
+      },
+      {
+        "nombre": "Lado B",
+        "canciones": [
+          "She's a Lady",
+          "Funny Familiar Forgotten Feelings",
+          "Delilah",
+          "Help Yourself",
+          "Daughter of Darkness"
+        ]
+      }
+    ]
   }
 ]
