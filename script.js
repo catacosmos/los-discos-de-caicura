@@ -17,7 +17,7 @@ function normalizarTexto(texto) {
 
 async function cargarData() {
   try {
-    const response = await fetch("data/vinilos.json?v=fechas-morrissey-collins");
+    const response = await fetch("data/vinilos.json?v=tanda-queen-u2");
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
