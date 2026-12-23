@@ -1,4 +1,6 @@
 let vinilos = [];
+const versionPortadas = "portadas-20261223";
+
 const searchInput = document.getElementById("search-input");
 const btnBorrarBusqueda = document.getElementById("btn-borrar-busqueda");
 const btnToggle = document.getElementById("btn-toggle-filtros");
@@ -17,7 +19,7 @@ function normalizarTexto(texto) {
 
 async function cargarData() {
   try {
-    const response = await fetch("data/vinilos.json?v=tanda-cine");
+    const response = await fetch("data/vinilos.json?v=portadas-20261223");
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
@@ -82,7 +84,7 @@ function mostrarVinilos(lista) {
     const anioMostrar = v.año_original || "N/A";
 
     div.innerHTML = `
-        <img src="${v.portada}" loading="lazy" alt="${v.titulo}" onerror="this.onerror=null; this.src='images/default-vinyl.png';">
+        <img src="${v.portada}?v=${versionPortadas}" loading="lazy" alt="${v.titulo}" onerror="this.onerror=null; this.src='images/default-vinyl.png';">
         <h3>${v.titulo}</h3>
         <p><strong>${v.artista}</strong></p>
         <p>${anioMostrar}</p>
@@ -125,7 +127,7 @@ function abrirModal(v) {
 
   content.innerHTML = `
       <div class="modal-grid">
-        <img src="${v.portada}" alt="Portada de ${v.titulo}" onerror="this.onerror=null; this.src='images/default-vinyl.png';">
+        <img src="${v.portada}?v=${versionPortadas}" alt="Portada de ${v.titulo}" onerror="this.onerror=null; this.src='images/default-vinyl.png';">
         <div>
           <h2>${v.titulo}</h2>
           <p><strong>Artista:</strong> ${v.artista}</p>
