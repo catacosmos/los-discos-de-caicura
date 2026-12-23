@@ -17,7 +17,7 @@ function normalizarTexto(texto) {
 
 async function cargarData() {
   try {
-    const response = await fetch("data/vinilos.json?v=tanda-queen-u2");
+    const response = await fetch("data/vinilos.json?v=tanda-cine");
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
@@ -64,7 +64,17 @@ function mostrarVinilos(lista) {
     return;
   }
 
-  lista.forEach((v) => {
+  const discos = lista.filter(v => !v.cine);
+  const cine = lista.filter(v => v.cine)
+    .sort((a, b) => a.titulo.localeCompare(b.titulo, "es", { sensitivity: "base" }));
+
+  [...discos, ...cine].forEach((v, indice) => {
+    if (cine.length && indice === discos.length) {
+      const titulo = document.createElement("h2");
+      titulo.className = "titulo-cine";
+      titulo.textContent = "Bandas sonoras y música de cine";
+      container.appendChild(titulo);
+    }
     const div = document.createElement("div");
     div.classList.add("vinilo-card");
     div.onclick = () => abrirModal(v);
@@ -72,7 +82,7 @@ function mostrarVinilos(lista) {
     const anioMostrar = v.año_original || "N/A";
 
     div.innerHTML = `
-        <img src="${v.portada}" alt="${v.titulo}" onerror="this.onerror=null; this.src='images/default-vinyl.png';">
+        <img src="${v.portada}" loading="lazy" alt="${v.titulo}" onerror="this.onerror=null; this.src='images/default-vinyl.png';">
         <h3>${v.titulo}</h3>
         <p><strong>${v.artista}</strong></p>
         <p>${anioMostrar}</p>
