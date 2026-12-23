@@ -1,5 +1,5 @@
 let vinilos = [];
-const versionPortadas = "portadas-20261223";
+const versionPortadas = "portadas-revision-20261223";
 
 const searchInput = document.getElementById("search-input");
 const btnBorrarBusqueda = document.getElementById("btn-borrar-busqueda");
@@ -19,7 +19,7 @@ function normalizarTexto(texto) {
 
 async function cargarData() {
   try {
-    const response = await fetch("data/vinilos.json?v=portadas-20261223");
+    const response = await fetch("data/vinilos.json?v=portadas-revision-20261223");
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
     }
