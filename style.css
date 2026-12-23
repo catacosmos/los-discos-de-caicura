@@ -320,3 +320,9 @@ footer strong { color: #888; text-transform: none; font-weight: normal; letter-s
     grid-template-columns: 1fr; /* Una sola columna en celular */
   }
 }
+
+.titulo-cine {
+    flex: 0 0 100%;
+    text-align: center;
+    margin: 1.5rem 0 0;
+}
